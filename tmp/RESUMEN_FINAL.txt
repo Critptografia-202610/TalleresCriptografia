@@ -1,0 +1,143 @@
+SOLUCION COMPLETA: REQUISITO GRAFICO DE COMUNICACIONES
+=======================================================
+
+ENUNCIADO REQUERIDO:
+"Registre graficamente (evitando el uso de tablas) los valores de PDR
+(Packet Delivery Ratio), latencia y RSSI durante un periodo de 5 minutos
+para esta transmision. Asimismo, registre la distancia fisica entre el
+transmisor y el receptor."
+
+=======================================================
+SCRIPTS DISPONIBLES
+=======================================================
+
+1. generar_tablas_comunicaciones.py
+   - Limpia datos crudos de datos*.csv
+   - Genera tablas tabulares (CSV, Excel, Markdown)
+   - RECOMENDADO: Ejecutar primero para verificar integridad de datos
+
+   Uso:
+   $ python3 generar_tablas_comunicaciones.py
+
+2. graficar_comunicaciones.py (*** PARA CUMPLIR REQUISITO GRAFICO ***)
+   - Genera graficos SIN TABLAS
+   - Muestra PDR (%), Latencia (ms), RSSI (dBm) vs. Tiempo
+   - Anota distancia y condiciones en el titulo
+   - Genera grafico individual por archivo + combinado
+
+   Uso basico:
+   $ python3 graficar_comunicaciones.py --output-dir salidas
+
+   Uso con anotaciones (EJERCICIO 1.4):
+   $ python3 graficar_comunicaciones.py \
+       --distance-m 25 \
+       --conditions "Patio libre de interferencias"
+
+   Uso con potencia diferente (EJERCICIO 1.5):
+   $ python3 graficar_comunicaciones.py \
+       --distance-m 25 \
+       --conditions "Potencia de transmision: -14 dBm"
+
+   Uso en ubicacion diferente (EJERCICIO 1.6):
+   $ python3 graficar_comunicaciones.py \
+       --distance-m 40 \
+       --conditions "Ubicacion: Pasillo sin interferencias electromagneticas"
+
+3. generador_escenarios.py (*** FACILITA EJERCICIOS 1.4, 1.5, 1.6 ***)
+   - Interfaz interactiva para generar multiples escenarios
+   - Preconfigurados los 8 casos: 1 base + 4 potencias + 3 ubicaciones
+   - Permite crear escenarios personalizados
+
+   Uso:
+   $ python3 generador_escenarios.py
+
+=======================================================
+SALIDA ESPERADA
+=======================================================
+
+Archivos PNG: grafico_datos1.png, grafico_datos2.png, etc.
+Cada uno contiene 3 subgraficos:
+  - PDR (%) - linea verde con marcadores circulares
+  - Latencia (ms) - linea naranja con marcadores cuadrados
+  - RSSI (dBm) - linea azul con marcadores triangulares
+
+Ejemplo de titulo:
+  "Archivo: datos1 | Distancia: 25 m | Condiciones: Patio libre de interferencias"
+
+Archivo: grafico_combinado.png
+  Resumen de todos los archivos en un unico grafico
+
+=======================================================
+COMO CUMPLIR CADA EJERCICIO
+=======================================================
+
+EJERCICIO 1.4 (5 minutos, un lugar, LED titilando):
+  1. Coloca el LED titilando en ubicacion libre de interferencias
+  2. Recolecta datos con el codigo Arduino del PDF -> datos.csv
+  3. Renombra a datos1.csv en este directorio
+  4. Ejecuta:
+     $ python3 graficar_comunicaciones.py \
+         --distance-m <DISTANCIA> \
+         --conditions "Lugar: descripcion"
+  5. Adjunta grafico_datos1.png al informe
+
+EJERCICIO 1.5 (4 potencias diferentes):
+  1. Repite el experimento 4 veces con:
+     - Potencia: -2 dBm, -8 dBm, -14 dBm, -20 dBm
+  2. Guarda como datos_p1.csv, datos_p2.csv, datos_p3.csv, datos_p4.csv
+  3. Para cada potencia:
+     $ python3 graficar_comunicaciones.py \
+         --input-dir . \
+         --output-dir salidas_ej15_px \
+         --distance-m <DISTANCIA> \
+         --conditions "Potencia: -<X> dBm"
+  4. Compara graficas
+
+EJERCICIO 1.6 (3 ubicaciones diferentes):
+  1. Repite el experimento en 3 ubicaciones distintas
+  2. Documenta condiciones de cada lugar
+  3. Guarda como datos_loc1.csv, datos_loc2.csv, datos_loc3.csv
+  4. Para cada ubicacion:
+     $ python3 graficar_comunicaciones.py \
+         --input-dir . \
+         --output-dir salidas_ej16_locX \
+         --distance-m <DISTANCIA> \
+         --conditions "Ubicacion X: descripcion"
+  5. Adjunta los 3 graficos al informe
+
+=======================================================
+REQUISITOS (ya instalados)
+=======================================================
+
+pip install -r ../requirements.txt
+
+Dependencias necesarias:
+  - numpy
+  - openpyxl
+  - matplotlib
+
+=======================================================
+VENTAJAS DE ESTA SOLUCION
+=======================================================
+
+[+] Graficos SIN TABLAS (exactamente como lo pide el enunciado)
+[+] Anotacion automatica de distancia y condiciones
+[+] Calculo automatico de PDR, latencia y RSSI por ventana
+[+] Generador interactivo para multiples escenarios
+[+] Reproducible (mismo comando = mismo grafico)
+[+] Alta resolucion (150 dpi, archivos PNG legibles)
+[+] Combinacion de multiples transmisiones en un solo grafico
+
+=======================================================
+PROXIMIOS PASOS
+=======================================================
+
+1. Lee README_GRAFICOS.md para mas detalles
+2. Ejecuta: python3 generador_escenarios.py
+3. Selecciona opcion 1 ver escenarios preconfigurados
+4. Recolecta tus datos del Arduino
+5. Ejecuta graficos con tu distancia y condiciones reales
+6. Adjunta graficos al informe del taller
+
+=======================================================
+

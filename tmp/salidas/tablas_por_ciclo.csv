@@ -1,0 +1,760 @@
+archivo,bloque,timestamp,mensaje_1,tipo_1,rssi_1,mensaje_2,tipo_2,rssi_2,mensaje_3,tipo_3,rssi_3
+datos1.csv,0,2026-04-28 14:03:13,QUE SE DICE 84,counter,-111,1111,control,-116,0000,control,-115
+datos1.csv,1,2026-04-28 14:03:14,QUE SE DICE 85,counter,-112,1111,control,-115,0000,control,-115
+datos1.csv,2,2026-04-28 14:03:15,QUE SE DICE 86,counter,-112,1111,control,-116,0000,control,-116
+datos1.csv,3,2026-04-28 14:03:17,QUE SE DICE 87,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,4,2026-04-28 14:03:18,QUE SE DICE 88,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,5,2026-04-28 14:03:19,QUE SE DICE 89,counter,-113,1111,control,-118,0000,control,-116
+datos1.csv,6,2026-04-28 14:03:20,QUE SE DICE 90,counter,-112,1111,control,-116,0000,control,-116
+datos1.csv,7,2026-04-28 14:03:22,QUE SE DICE 91,counter,-113,1111,control,-117,0000,control,-116
+datos1.csv,8,2026-04-28 14:03:23,QUE SE DICE 92,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,9,2026-04-28 14:03:24,QUE SE DICE 93,counter,-111,1111,control,-115,0000,control,-114
+datos1.csv,10,2026-04-28 14:03:26,QUE SE DICE 94,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,11,2026-04-28 14:03:27,QUE SE DICE 95,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,12,2026-04-28 14:03:28,QUE SE DICE 96,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,13,2026-04-28 14:03:30,QUE SE DICE 97,counter,-111,1111,control,-115,0000,control,-113
+datos1.csv,14,2026-04-28 14:03:31,QUE SE DICE 98,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,15,2026-04-28 14:03:32,QUE SE DICE 99,counter,-110,1111,control,-114,0000,control,-115
+datos1.csv,16,2026-04-28 14:03:34,QUE SE DICE 100,counter,-111,1111,control,-115,0000,control,-116
+datos1.csv,17,2026-04-28 14:03:35,QUE SE DICE 101,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,18,2026-04-28 14:03:36,QUE SE DICE 102,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,19,2026-04-28 14:03:37,QUE SE DICE 103,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,20,2026-04-28 14:03:39,QUE SE DICE 104,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,21,2026-04-28 14:03:40,QUE SE DICE 105,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,22,2026-04-28 14:03:41,QUE SE DICE 106,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,23,2026-04-28 14:03:43,QUE SE DICE 107,counter,-112,1111,control,-115,0000,control,-116
+datos1.csv,24,2026-04-28 14:03:44,QUE SE DICE 108,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,25,2026-04-28 14:03:45,QUE SE DICE 109,counter,-112,1111,control,-116,0000,control,-115
+datos1.csv,26,2026-04-28 14:03:47,QUE SE DICE 110,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,27,2026-04-28 14:03:48,QUE SE DICE 111,counter,-113,1111,control,-117,0000,control,-117
+datos1.csv,28,2026-04-28 14:03:49,QUE SE DICE 112,counter,-113,1111,control,-117,0000,control,-117
+datos1.csv,29,2026-04-28 14:03:51,QUE SE DICE 113,counter,-112,1111,control,-116,0000,control,-116
+datos1.csv,30,2026-04-28 14:03:52,QUE SE DICE 114,counter,-113,1111,control,-115,0000,control,-116
+datos1.csv,31,2026-04-28 14:03:53,QUE SE DICE 115,counter,-112,1111,control,-117,0000,control,-116
+datos1.csv,32,2026-04-28 14:03:55,QUE SE DICE 116,counter,-112,1111,control,-115,0000,control,-115
+datos1.csv,33,2026-04-28 14:03:56,QUE SE DICE 117,counter,-113,1111,control,-117,0000,control,-116
+datos1.csv,34,2026-04-28 14:03:57,QUE SE DICE 118,counter,-111,1111,control,-115,0000,control,-116
+datos1.csv,35,2026-04-28 14:03:58,QUE SE DICE 119,counter,-113,1111,control,-117,0000,control,-117
+datos1.csv,36,2026-04-28 14:04:00,QUE SE DICE 120,counter,-113,1111,control,-116,0000,control,-116
+datos1.csv,37,2026-04-28 14:04:01,QUE SE DICE 121,counter,-112,1111,control,-115,0000,control,-116
+datos1.csv,38,2026-04-28 14:04:02,QUE SE DICE 122,counter,-114,1111,control,-119,0000,control,-117
+datos1.csv,39,2026-04-28 14:04:04,QUE SE DICE 123,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,40,2026-04-28 14:04:05,QUE SE DICE 124,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,41,2026-04-28 14:04:06,QUE SE DICE 125,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,42,2026-04-28 14:04:08,QUE SE DICE 126,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,43,2026-04-28 14:04:09,QUE SE DICE 127,counter,-111,1111,control,-114,0000,control,-114
+datos1.csv,44,2026-04-28 14:04:10,QUE SE DICE 128,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,45,2026-04-28 14:04:12,QUE SE DICE 129,counter,-111,1111,control,-115,0000,control,-114
+datos1.csv,46,2026-04-28 14:04:13,QUE SE DICE 130,counter,-111,1111,control,-115,0000,control,-114
+datos1.csv,47,2026-04-28 14:04:14,QUE SE DICE 131,counter,-111,1111,control,-115,0000,control,-114
+datos1.csv,48,2026-04-28 14:04:16,QUE SE DICE 132,counter,-111,1111,control,-115,0000,control,-114
+datos1.csv,49,2026-04-28 14:04:17,QUE SE DICE 133,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,50,2026-04-28 14:04:18,QUE SE DICE 134,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,51,2026-04-28 14:04:19,QUE SE DICE 135,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,52,2026-04-28 14:04:21,QUE SE DICE 136,counter,-111,1111,control,-114,0000,control,-115
+datos1.csv,53,2026-04-28 14:04:22,QUE SE DICE 137,counter,-111,1111,control,-114,0000,control,-115
+datos1.csv,54,2026-04-28 14:04:23,QUE SE DICE 138,counter,-110,1111,control,-114,0000,control,-114
+datos1.csv,55,2026-04-28 14:04:25,QUE SE DICE 139,counter,-118,1111,control,-120,0000,control,-122
+datos1.csv,56,2026-04-28 14:04:26,QUE SE DICE 140,counter,-112,1111,control,-116,0000,control,-115
+datos1.csv,57,2026-04-28 14:04:27,QUE SE DICE 141,counter,-109,1111,control,-114,0000,control,-114
+datos1.csv,58,2026-04-28 14:04:29,QUE SE DICE 142,counter,-109,1111,control,-118,0000,control,-118
+datos1.csv,59,2026-04-28 14:04:30,QUE SE DICE 143,counter,-112,1111,control,-116,0000,control,-116
+datos1.csv,60,2026-04-28 14:04:31,QUE SE DICE 144,counter,-110,1111,control,-114,0000,control,-114
+datos1.csv,61,2026-04-28 14:04:33,QUE SE DICE 145,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,62,2026-04-28 14:04:34,QUE SE DICE 146,counter,-110,1111,control,-114,0000,control,-114
+datos1.csv,63,2026-04-28 14:04:35,QUE SE DICE 147,counter,-113,1111,control,-116,0000,control,-117
+datos1.csv,64,2026-04-28 14:04:36,QUE SE DICE 148,counter,-113,1111,control,-118,0000,control,-117
+datos1.csv,65,2026-04-28 14:04:38,QUE SE DICE 149,counter,-112,1111,control,-115,0000,control,-117
+datos1.csv,66,2026-04-28 14:04:39,QUE SE DICE 150,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,67,2026-04-28 14:04:40,QUE SE DICE 151,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,68,2026-04-28 14:04:42,QUE SE DICE 152,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,69,2026-04-28 14:04:43,QUE SE DICE 153,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,70,2026-04-28 14:04:44,QUE SE DICE 154,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,71,2026-04-28 14:04:46,QUE SE DICE 155,counter,-111,1111,control,-115,0000,control,-114
+datos1.csv,72,2026-04-28 14:04:47,QUE SE DICE 156,counter,-112,1111,control,-115,0000,control,-115
+datos1.csv,73,2026-04-28 14:04:48,QUE SE DICE 157,counter,-111,1111,control,-115,0000,control,-116
+datos1.csv,74,2026-04-28 14:04:50,QUE SE DICE 158,counter,-115,1111,control,-118,0000,control,-119
+datos1.csv,75,2026-04-28 14:04:51,QUE SE DICE 159,counter,-115,1111,control,-121,0000,control,-119
+datos1.csv,76,2026-04-28 14:04:52,QUE SE DICE 160,counter,-119,1111,control,-122,0000,control,-120
+datos1.csv,77,2026-04-28 14:04:54,QUE SE DICE 161,counter,-120,1111,control,-122,0000,control,-123
+datos1.csv,78,2026-04-28 14:04:55,QUE SE DICE 162,counter,-120,1111,control,-122,0000,control,-122
+datos1.csv,79,2026-04-28 14:04:56,QUE SE DICE 163,counter,-115,1111,control,-120,0000,control,-121
+datos1.csv,80,2026-04-28 14:04:57,QUE SE DICE 164,counter,-117,1111,control,-121,0000,control,-121
+datos1.csv,81,2026-04-28 14:04:59,QUE SE DICE 165,counter,-113,1111,control,-116,0000,control,-117
+datos1.csv,82,2026-04-28 14:05:00,QUE SE DICE 166,counter,-113,1111,control,-117,0000,control,-117
+datos1.csv,83,2026-04-28 14:05:01,QUE SE DICE 167,counter,-114,1111,control,-117,0000,control,-117
+datos1.csv,84,2026-04-28 14:05:03,QUE SE DICE 168,counter,-114,1111,control,-117,0000,control,-118
+datos1.csv,85,2026-04-28 14:05:04,QUE SE DICE 169,counter,-114,1111,control,-117,0000,control,-117
+datos1.csv,86,2026-04-28 14:05:05,QUE SE DICE 170,counter,-114,1111,control,-118,0000,control,-118
+datos1.csv,87,2026-04-28 14:05:07,QUE SE DICE 171,counter,-115,1111,control,-119,0000,control,-119
+datos1.csv,88,2026-04-28 14:05:08,QUE SE DICE 172,counter,-114,1111,control,-118,0000,control,-118
+datos1.csv,89,2026-04-28 14:05:09,QUE SE DICE 173,counter,-114,1111,control,-117,0000,control,-117
+datos1.csv,90,2026-04-28 14:05:11,QUE SE DICE 174,counter,-116,1111,control,-118,0000,control,-119
+datos1.csv,91,2026-04-28 14:05:12,QUE SE DICE 175,counter,-114,1111,control,-118,0000,control,-118
+datos1.csv,92,2026-04-28 14:05:13,QUE SE DICE 176,counter,-116,1111,control,-118,0000,control,-118
+datos1.csv,93,2026-04-28 14:05:15,QUE SE DICE 177,counter,-115,1111,control,-119,0000,control,-118
+datos1.csv,94,2026-04-28 14:05:16,QUE SE DICE 178,counter,-113,1111,control,-116,0000,control,-116
+datos1.csv,95,2026-04-28 14:05:17,QUE SE DICE 179,counter,-114,1111,control,-117,0000,control,-117
+datos1.csv,96,2026-04-28 14:05:18,QUE SE DICE 180,counter,-113,1111,control,-117,0000,control,-117
+datos1.csv,97,2026-04-28 14:05:20,QUE SE DICE 181,counter,-112,1111,control,-117,0000,control,-117
+datos1.csv,98,2026-04-28 14:05:21,QUE SE DICE 182,counter,-113,1111,control,-116,0000,control,-117
+datos1.csv,99,2026-04-28 14:05:22,QUE SE DICE 183,counter,-113,1111,control,-117,0000,control,-117
+datos1.csv,100,2026-04-28 14:05:24,QUE SE DICE 184,counter,-112,1111,control,-116,0000,control,-116
+datos1.csv,101,2026-04-28 14:05:25,QUE SE DICE 185,counter,-114,1111,control,-117,0000,control,-117
+datos1.csv,102,2026-04-28 14:05:26,QUE SE DICE 186,counter,-113,1111,control,-117,0000,control,-117
+datos1.csv,103,2026-04-28 14:05:28,QUE SE DICE 187,counter,-113,1111,control,-117,0000,control,-116
+datos1.csv,104,2026-04-28 14:05:29,QUE SE DICE 188,counter,-113,1111,control,-116,0000,control,-117
+datos1.csv,105,2026-04-28 14:05:30,QUE SE DICE 189,counter,-112,1111,control,-116,0000,control,-116
+datos1.csv,106,2026-04-28 14:05:32,QUE SE DICE 190,counter,-113,1111,control,-117,0000,control,-115
+datos1.csv,107,2026-04-28 14:05:33,QUE SE DICE 191,counter,-111,1111,control,-115,0000,control,-116
+datos1.csv,108,2026-04-28 14:05:34,QUE SE DICE 192,counter,-113,1111,control,-116,0000,control,-116
+datos1.csv,109,2026-04-28 14:05:35,QUE SE DICE 193,counter,-113,1111,control,-117,0000,control,-117
+datos1.csv,110,2026-04-28 14:05:37,QUE SE DICE 194,counter,-112,1111,control,-116,0000,control,-116
+datos1.csv,111,2026-04-28 14:05:38,QUE SE DICE 195,counter,-112,1111,control,-116,0000,control,-116
+datos1.csv,112,2026-04-28 14:05:39,QUE SE DICE 196,counter,-115,1111,control,-118,0000,control,-118
+datos1.csv,113,2026-04-28 14:05:41,QUE SE DICE 197,counter,-116,1111,control,-120,0000,control,-120
+datos1.csv,114,2026-04-28 14:05:42,QUE SE DICE 198,counter,-117,1111,control,-119,0000,control,-118
+datos1.csv,115,2026-04-28 14:05:43,QUE SE DICE 199,counter,-116,1111,control,-119,0000,control,-121
+datos1.csv,116,2026-04-28 14:05:45,QUE SE DICE 200,counter,-115,1111,control,-120,0000,control,-120
+datos1.csv,117,2026-04-28 14:05:46,QUE SE DICE 201,counter,-117,1111,control,-120,0000,control,-120
+datos1.csv,118,2026-04-28 14:05:47,QUE SE DICE 202,counter,-117,1111,control,-120,0000,control,-120
+datos1.csv,119,2026-04-28 14:05:49,QUE SE DICE 203,counter,-118,1111,control,-119,0000,control,-121
+datos1.csv,120,2026-04-28 14:05:50,QUE SE DICE 204,counter,-117,1111,control,-121,0000,control,-119
+datos1.csv,121,2026-04-28 14:05:51,QUE SE DICE 205,counter,-114,1111,control,-117,0000,control,-116
+datos1.csv,122,2026-04-28 14:05:53,QUE SE DICE 206,counter,-111,1111,control,-116,0000,control,-115
+datos1.csv,123,2026-04-28 14:05:54,QUE SE DICE 207,counter,-112,1111,control,-117,0000,control,-117
+datos1.csv,124,2026-04-28 14:05:55,QUE SE DICE 208,counter,-113,1111,control,-117,0000,control,-117
+datos1.csv,125,2026-04-28 14:05:56,QUE SE DICE 209,counter,-114,1111,control,-118,0000,control,-118
+datos1.csv,126,2026-04-28 14:05:58,QUE SE DICE 210,counter,-114,1111,control,-118,0000,control,-117
+datos1.csv,127,2026-04-28 14:05:59,QUE SE DICE 211,counter,-113,1111,control,-117,0000,control,-117
+datos1.csv,128,2026-04-28 14:06:00,QUE SE DICE 212,counter,-114,1111,control,-118,0000,control,-118
+datos1.csv,129,2026-04-28 14:06:02,QUE SE DICE 213,counter,-114,1111,control,-118,0000,control,-118
+datos1.csv,130,2026-04-28 14:06:03,QUE SE DICE 214,counter,-112,1111,control,-115,0000,control,-115
+datos1.csv,131,2026-04-28 14:06:04,QUE SE DICE 215,counter,-112,1111,control,-116,0000,control,-116
+datos1.csv,132,2026-04-28 14:06:06,QUE SE DICE 216,counter,-113,1111,control,-116,0000,control,-116
+datos1.csv,133,2026-04-28 14:06:07,QUE SE DICE 217,counter,-112,1111,control,-115,0000,control,-115
+datos1.csv,134,2026-04-28 14:06:08,QUE SE DICE 218,counter,-113,1111,control,-118,0000,control,-119
+datos1.csv,135,2026-04-28 14:06:10,QUE SE DICE 219,counter,-112,1111,control,-116,0000,control,-115
+datos1.csv,136,2026-04-28 14:06:11,QUE SE DICE 220,counter,-112,1111,control,-115,0000,control,-115
+datos1.csv,137,2026-04-28 14:06:12,QUE SE DICE 221,counter,-111,1111,control,-114,0000,control,-113
+datos1.csv,138,2026-04-28 14:06:14,QUE SE DICE 222,counter,-111,1111,control,-114,0000,control,-114
+datos1.csv,139,2026-04-28 14:06:15,QUE SE DICE 223,counter,-111,1111,control,-114,0000,control,-115
+datos1.csv,140,2026-04-28 14:06:16,QUE SE DICE 224,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,141,2026-04-28 14:06:17,QUE SE DICE 225,counter,-109,1111,control,-114,0000,control,-115
+datos1.csv,142,2026-04-28 14:06:19,QUE SE DICE 226,counter,-115,1111,control,-119,0000,control,-118
+datos1.csv,143,2026-04-28 14:06:20,QUE SE DICE 227,counter,-112,1111,control,-115,0000,control,-117
+datos1.csv,144,2026-04-28 14:06:21,QUE SE DICE 228,counter,-111,1111,control,-115,0000,control,-115
+datos1.csv,145,2026-04-28 14:06:23,QUE SE DICE 229,counter,-108,1111,control,-113,0000,control,-112
+datos1.csv,146,2026-04-28 14:06:24,QUE SE DICE 230,counter,-107,1111,control,-112,0000,control,-112
+datos1.csv,147,2026-04-28 14:06:25,QUE SE DICE 231,counter,-108,1111,control,-112,0000,control,-112
+datos1.csv,148,2026-04-28 14:06:27,QUE SE DICE 232,counter,-107,1111,control,-111,0000,control,-111
+datos1.csv,149,2026-04-28 14:06:28,QUE SE DICE 233,counter,-107,1111,control,-111,0000,control,-111
+datos1.csv,150,2026-04-28 14:06:29,QUE SE DICE 234,counter,-107,1111,control,-111,0000,control,-111
+datos1.csv,151,2026-04-28 14:06:31,QUE SE DICE 235,counter,-107,1111,control,-112,0000,control,-112
+datos1.csv,152,2026-04-28 14:06:32,QUE SE DICE 236,counter,-108,1111,control,-112,0000,control,-112
+datos1.csv,153,2026-04-28 14:06:33,QUE SE DICE 237,counter,-106,1111,control,-109,0000,control,-110
+datos1.csv,154,2026-04-28 14:06:34,QUE SE DICE 238,counter,-109,1111,control,-113,0000,control,-113
+datos1.csv,155,2026-04-28 14:06:36,QUE SE DICE 239,counter,-109,1111,control,-113,QUE SE DICE 240,counter,-109
+datos1.csv,156,2026-04-28 14:06:37,1111,control,-114,0000,control,-114,QUE SE DICE 241,counter,-110
+datos1.csv,157,2026-04-28 14:06:38,1111,control,-114,0000,control,-114,QUE SE DICE 242,counter,-111
+datos1.csv,158,2026-04-28 14:06:40,1111,control,-115,0000,control,-115,QUE SE DICE 243,counter,-113
+datos1.csv,159,2026-04-28 14:06:41,1111,control,-117,0000,control,-116,QUE SE DICE 244,counter,-112
+datos1.csv,160,2026-04-28 14:06:42,1111,control,-116,0000,control,-115,QUE SE DICE 245,counter,-111
+datos1.csv,161,2026-04-28 14:06:44,1111,control,-115,0000,control,-114,QUE SE DICE 246,counter,-111
+datos1.csv,162,2026-04-28 14:06:45,1111,control,-115,0000,control,-115,QUE SE DICE 247,counter,-112
+datos1.csv,163,2026-04-28 14:06:46,1111,control,-115,0000,control,-115,QUE SE DICE 248,counter,-111
+datos1.csv,164,2026-04-28 14:06:48,1111,control,-115,0000,control,-115,QUE SE DICE 249,counter,-111
+datos1.csv,165,2026-04-28 14:06:49,1111,control,-115,0000,control,-116,QUE SE DICE 250,counter,-112
+datos1.csv,166,2026-04-28 14:06:50,1111,control,-116,0000,control,-116,QUE SE DICE 251,counter,-111
+datos1.csv,167,2026-04-28 14:06:52,1111,control,-115,0000,control,-115,QUE SE DICE 252,counter,-113
+datos1.csv,168,2026-04-28 14:06:53,1111,control,-116,0000,control,-115,QUE SE DICE 253,counter,-112
+datos1.csv,169,2026-04-28 14:06:54,1111,control,-115,0000,control,-115,QUE SE DICE 254,counter,-112
+datos1.csv,170,2026-04-28 14:06:55,1111,control,-116,0000,control,-115,QUE SE DICE 255,counter,-112
+datos1.csv,171,2026-04-28 14:06:57,1111,control,-115,0000,control,-115,QUE SE DICE 256,counter,-112
+datos1.csv,172,2026-04-28 14:06:58,1111,control,-116,0000,control,-115,QUE SE DICE 257,counter,-111
+datos1.csv,173,2026-04-28 14:06:59,1111,control,-114,0000,control,-115,QUE SE DICE 258,counter,-104
+datos1.csv,174,2026-04-28 14:07:01,1111,control,-108,0000,control,-110,QUE SE DICE 259,counter,-102
+datos1.csv,175,2026-04-28 14:07:02,1111,control,-107,0000,control,-108,QUE SE DICE 260,counter,-104
+datos1.csv,176,2026-04-28 14:07:03,1111,control,-109,0000,control,-109,QUE SE DICE 261,counter,-103
+datos1.csv,177,2026-04-28 14:07:05,1111,control,-108,0000,control,-108,QUE SE DICE 262,counter,-103
+datos1.csv,178,2026-04-28 14:07:06,1111,control,-108,0000,control,-109,QUE SE DICE 263,counter,-103
+datos1.csv,179,2026-04-28 14:07:07,1111,control,-108,0000,control,-108,QUE SE DICE 264,counter,-104
+datos1.csv,180,2026-04-28 14:07:09,1111,control,-109,0000,control,-109,QUE SE DICE 265,counter,-105
+datos1.csv,181,2026-04-28 14:07:10,1111,control,-110,0000,control,-110,QUE SE DICE 266,counter,-105
+datos1.csv,182,2026-04-28 14:07:11,1111,control,-110,0000,control,-111,QUE SE DICE 267,counter,-106
+datos1.csv,183,2026-04-28 14:07:13,1111,control,-110,0000,control,-110,QUE SE DICE 268,counter,-106
+datos1.csv,184,2026-04-28 14:07:14,1111,control,-110,0000,control,-111,QUE SE DICE 269,counter,-107
+datos1.csv,185,2026-04-28 14:07:15,1111,control,-111,0000,control,-111,QUE SE DICE 270,counter,-107
+datos1.csv,186,2026-04-28 14:07:16,1111,control,-111,0000,control,-111,QUE SE DICE 271,counter,-106
+datos1.csv,187,2026-04-28 14:07:18,1111,control,-111,0000,control,-111,QUE SE DICE 272,counter,
+datos2.csv,0,2026-04-28 14:31:30,QUE SE DICE 17,counter,-119,1111,control,-122,0000,control,-123
+datos2.csv,1,2026-04-28 14:31:31,QUE SE DICE 18,counter,-119,1111,control,-123,0000,control,-123
+datos2.csv,2,2026-04-28 14:31:32,QUE SE DICE 19,counter,-116,1111,control,-120,0000,control,-123
+datos2.csv,3,2026-04-28 14:31:34,QUE SE DICE 20,counter,-118,1111,control,-123,QUE SE DICE 21,counter,-120
+datos2.csv,4,2026-04-28 14:31:35,1111,control,-123,0000,control,-122,QUE SE DICE 22,counter,-119
+datos2.csv,5,2026-04-28 14:31:36,1111,control,-122,0000,control,-122,QUE SE DICE 23,counter,-119
+datos2.csv,6,2026-04-28 14:31:38,1111,control,-122,0000,control,-123,QUE SE DICE 24,counter,-120
+datos2.csv,7,2026-04-28 14:31:39,1111,control,-123,0000,control,-124,1111,control,-119
+datos2.csv,8,2026-04-28 14:31:40,0000,control,-123,QUE SE DICE 26,counter,-118,1111,control,-122
+datos2.csv,9,2026-04-28 14:31:42,0000,control,-120,QUE SE DICE 27,counter,-118,1111,control,-123
+datos2.csv,10,2026-04-28 14:31:44,QUE SE DICE 28,counter,-119,1111,control,-122,0000,control,-122
+datos2.csv,11,2026-04-28 14:31:45,QUE SE DICE 29,counter,-120,1111,control,-123,0000,control,-120
+datos2.csv,12,2026-04-28 14:31:47,QUE SE DICE 30,counter,-119,1111,control,-123,QUE SE DICE 31,counter,-120
+datos2.csv,13,2026-04-28 14:31:48,1111,control,-122,QUE SE DICE 32,counter,-119,1111,control,-122
+datos2.csv,14,2026-04-28 14:31:50,0000,control,-123,QUE SE DICE 33,counter,-120,1111,control,-122
+datos2.csv,15,2026-04-28 14:31:51,0000,control,-123,QUE SE DICE 34,counter,-116,1111,control,-121
+datos2.csv,16,2026-04-28 14:31:52,0000,control,-122,QUE SE DICE 35,counter,-119,1111,control,-121
+datos2.csv,17,2026-04-28 14:31:53,0000,control,-122,QUE SE DICE 36,counter,-118,1111,control,-123
+datos2.csv,18,2026-04-28 14:31:55,0000,control,-124,QUE SE DICE 37,counter,-119,1111,control,-123
+datos2.csv,19,2026-04-28 14:31:56,0000,control,-122,QUE SE DICE 38,counter,-119,1111,control,-120
+datos2.csv,20,2026-04-28 14:31:57,0000,control,-123,QUE SE DICE 39,counter,-120,1111,control,-123
+datos2.csv,21,2026-04-28 14:31:59,0000,control,-123,QUE SE DICE 40,counter,-119,1111,control,-122
+datos2.csv,22,2026-04-28 14:32:00,0000,control,-122,QUE SE DICE 41,counter,-120,1111,control,-123
+datos2.csv,23,2026-04-28 14:32:01,0000,control,-123,QUE SE DICE 42,counter,-118,1111,control,-123
+datos2.csv,24,2026-04-28 14:32:03,0000,control,-123,QUE SE DICE 43,counter,-120,1111,control,-123
+datos2.csv,25,2026-04-28 14:32:04,0000,control,-123,QUE SE DICE 44,counter,-117,1111,control,-122
+datos2.csv,26,2026-04-28 14:32:05,0000,control,-123,QUE SE DICE 45,counter,-121,1111,control,-124
+datos2.csv,27,2026-04-28 14:32:07,0000,control,-123,QUE SE DICE 46,counter,-119,1111,control,-121
+datos2.csv,28,2026-04-28 14:32:09,QUE SE DICE 47,counter,-119,1111,control,-123,0000,control,-122
+datos2.csv,29,2026-04-28 14:32:10,QUE SE DICU!t<,unknown,-116,1111,control,-121,0000,control,-120
+datos2.csv,30,2026-04-28 14:32:12,QUE SE DICE 49,counter,-119,1111,control,-122,0000,control,-123
+datos2.csv,31,2026-04-28 14:32:13,QUE SE DICE 50,counter,-120,1111,control,-123,0000,control,-123
+datos2.csv,32,2026-04-28 14:32:14,QUE SE DICE 51,counter,-120,1111,control,-123,0000,control,-120
+datos2.csv,33,2026-04-28 14:32:16,QUE SE DICE 52,counter,-118,1111,control,-122,0000,control,-120
+datos2.csv,34,2026-04-28 14:32:17,QUE SE DICE 53,counter,-119,1111,control,-123,0000,control,-123
+datos2.csv,35,2026-04-28 14:32:18,QUE SE DICE 54,counter,-116,1111,control,-120,0000,control,-123
+datos2.csv,36,2026-04-28 14:32:20,QUE SE DICE 55,counter,-118,1111,control,-122,0000,control,-122
+datos2.csv,37,2026-04-28 14:32:21,QUE SE DICE 56,counter,-120,1111,control,-123,0000,control,-122
+datos2.csv,38,2026-04-28 14:32:22,QUE SE DICE 57,counter,-119,1111,control,-124,0000,control,-123
+datos2.csv,39,2026-04-28 14:32:23,QUE SE DICE 58,counter,-116,1111,control,-122,0000,control,-122
+datos2.csv,40,2026-04-28 14:32:25,QUE SE DICE 59,counter,-120,1111,control,-123,0000,control,-123
+datos2.csv,41,2026-04-28 14:32:26,QUE SE DICE 60,counter,-120,1111,control,-122,0000,control,-123
+datos2.csv,42,2026-04-28 14:32:27,QUE SE DICE 61,counter,-120,1111,control,-123,0000,control,-124
+datos2.csv,43,2026-04-28 14:32:29,QUE SE DICE 62,counter,-116,1111,control,-123,0000,control,-123
+datos2.csv,44,2026-04-28 14:32:30,QUE SE DICE 63,counter,-116,1111,control,-122,QUE SE DICE 64,counter,-119
+datos2.csv,45,2026-04-28 14:32:31,1111,control,-122,0000,control,-123,QUE SE DICE 65,counter,-119
+datos2.csv,46,2026-04-28 14:32:33,1111,control,-123,0000,control,-123,QUE SE DICE 66,counter,-118
+datos2.csv,47,2026-04-28 14:32:34,0000,control,-123,QUE SE DICE 67,counter,-118,1111,control,-120
+datos2.csv,48,2026-04-28 14:32:35,0000,control,-123,QUE SE DICE 68,counter,-116,1111,control,-122
+datos2.csv,49,2026-04-28 14:32:37,0000,control,-122,QUE SE DICE 69,counter,-119,1111,control,-123
+datos2.csv,50,2026-04-28 14:32:38,0000,control,-122,QUE SE DICE 70,counter,-118,0000,control,-120
+datos2.csv,51,2026-04-28 14:32:41,QUE SE DICE 71,counter,-120,1111,control,-124,0000,control,-124
+datos2.csv,52,2026-04-28 14:32:42,QUE SE DICE 72,counter,-119,1111,control,-123,0000,control,-122
+datos2.csv,53,2026-04-28 14:32:43,QUE SE DICE 73,counter,-120,1111,control,-121,0000,control,-123
+datos2.csv,54,2026-04-28 14:32:44,QUE SE DICE 74,counter,-119,1111,control,-123,0000,control,-123
+datos2.csv,55,2026-04-28 14:32:46,QUE SE DICE 75,counter,-119,1111,control,-122,0000,control,-124
+datos2.csv,56,2026-04-28 14:32:47,QUE SE DICE 76,counter,-120,1111,control,-123,0000,control,-123
+datos2.csv,57,2026-04-28 14:32:48,QUE SE DICE 77,counter,-120,1111,control,-123,0000,control,-122
+datos2.csv,58,2026-04-28 14:32:50,QUE SE DICE 78,counter,-120,1111,control,-123,0000,control,-124
+datos2.csv,59,2026-04-28 14:32:51,QUE SE DICE 79,counter,-118,1111,control,-123,0000,control,-124
+datos2.csv,60,2026-04-28 14:32:52,1111,control,-122,0000,control,-124,QM 3E $GE%$a^,unknown,-119
+datos2.csv,61,2026-04-28 14:32:54,1111,control,-122,0000,control,-123,QUE SE DICE 82,counter,-119
+datos2.csv,62,2026-04-28 14:32:55,1111,control,-123,0000,control,-123,QUE SE DICE 83,counter,-117
+datos2.csv,63,2026-04-28 14:32:56,1111,control,-122,0000,control,-123,QUE SE DICE 84,counter,-118
+datos2.csv,64,2026-04-28 14:32:58,1111,control,-122,0000,control,-123,QUE SE DICE 85,counter,-120
+datos2.csv,65,2026-04-28 14:32:59,1111,control,-123,QUE SE DICE 86,counter,-119,1111,control,-123
+datos2.csv,66,2026-04-28 14:33:00,0000,control,-123,QUE SE DICE 87,counter,-120,1111,control,-123
+datos2.csv,67,2026-04-28 14:33:02,0000,control,-121,QUE SE DICE 88,counter,-118,1111,control,-122
+datos2.csv,68,2026-04-28 14:33:04,QUE SE DICE 89,counter,-120,1111,control,-123,0000,control,-124
+datos2.csv,69,2026-04-28 14:33:05,QUE SE DICE 90,counter,-116,1111,control,-120,0000,control,-123
+datos2.csv,70,2026-04-28 14:33:07,QUE SE DICE 91,counter,-119,1111,control,-121,0000,control,-122
+datos2.csv,71,2026-04-28 14:33:08,QUE SE DICE 92,counter,-118,1111,control,-122,0000,control,-122
+datos2.csv,72,2026-04-28 14:33:09,QUE SE DICE 93,counter,-115,1111,control,-122,0000,control,-123
+datos2.csv,73,2026-04-28 14:33:11,QUE SE DICE 94,counter,-118,1111,control,-123,QUE SE DICE 95,counter,-119
+datos2.csv,74,2026-04-28 14:33:12,1111,control,-120,0000,control,-123,QUE SE DICE 96,counter,-119
+datos2.csv,75,2026-04-28 14:33:13,1111,control,-122,0000,control,-122,QUE SE DICE 97,counter,-120
+datos2.csv,76,2026-04-28 14:33:15,1111,control,-124,0000,control,-122,QUE SE DICE 98,counter,-119
+datos2.csv,77,2026-04-28 14:33:16,1111,control,-123,0000,control,-123,QUE SE DICE 99,counter,-120
+datos2.csv,78,2026-04-28 14:33:17,1111,control,-123,0000,control,-122,QUE SE DICE 100,counter,-119
+datos2.csv,79,2026-04-28 14:33:19,1111,control,-122,0000,control,-124,QUE SE DICE 101,counter,-119
+datos2.csv,80,2026-04-28 14:33:20,1111,control,-123,0000,control,-123,QUE SE DICE 102,counter,-120
+datos2.csv,81,2026-04-28 14:33:21,1111,control,-123,0000,control,-124,QUE SE DICE 103,counter,-120
+datos2.csv,82,2026-04-28 14:33:23,1111,control,-122,0000,control,-123,QUE SE DICE 104,counter,-117
+datos2.csv,83,2026-04-28 14:33:24,1111,control,-120,0000,control,-122,QUE SE DICE 105,counter,-120
+datos2.csv,84,2026-04-28 14:33:25,1111,control,-123,0000,control,-124,QUE SE DICE 106,counter,-119
+datos2.csv,85,2026-04-28 14:33:26,1111,control,-122,0000,control,-122,QUE SE DICE 107,counter,-120
+datos2.csv,86,2026-04-28 14:33:28,1111,control,-123,0000,control,-123,QUE SE DICE 108,counter,-117
+datos2.csv,87,2026-04-28 14:33:29,1111,control,-122,0000,control,-124,]UM TbICE@2 M,unknown,-117
+datos2.csv,88,2026-04-28 14:33:30,1111,control,-119,0000,control,-120,QUE SE DICE 110,counter,-116
+datos2.csv,89,2026-04-28 14:33:32,1111,control,-122,0000,control,-122,QUE SE DICE 111,counter,-116
+datos2.csv,90,2026-04-28 14:33:33,1111,control,-123,0000,control,-120,QUE SE DICE 112,counter,-120
+datos2.csv,91,2026-04-28 14:33:34,1111,control,-124,0000,control,-122,QUE SE DICE 113,counter,-119
+datos2.csv,92,2026-04-28 14:33:36,1111,control,-123,QUE SE DICE 114,counter,-119,1111,control,-122
+datos2.csv,93,2026-04-28 14:33:37,0000,control,-122,QUE SE DICE 119,counter,-117,1111,control,-123
+datos2.csv,94,2026-04-28 14:33:38,0000,control,-123,QUE SE DICE 116,counter,-119,1111,control,-121
+datos2.csv,95,2026-04-28 14:33:41,QUE SE DICE 117,counter,-119,1111,control,-123,0000,control,-123
+datos2.csv,96,2026-04-28 14:33:42,QUE SE DICE 118,counter,-118,1111,control,-120,0000,control,-123
+datos2.csv,97,2026-04-28 14:33:43,1111,control,-120,0000,control,-124,QUE SE DICE 120,counter,-119
+datos2.csv,98,2026-04-28 14:33:45,1111,control,-121,QUE SE DICE 121,counter,-118,1111,control,-120
+datos2.csv,99,2026-04-28 14:33:46,0000,control,-123,QUE SE DICE 122,counter,-120,1111,control,-124
+datos2.csv,100,2026-04-28 14:33:49,QUE SE DICE 123,counter,-119,0000,control,-122,QUE SE DICE 124,counter,-120
+datos2.csv,101,2026-04-28 14:33:50,1111,control,-123,0000,control,-123,QUE SE DICE 125,counter,-120
+datos2.csv,102,2026-04-28 14:33:51,1111,control,-122,0000,control,-123,QUE SE DICE 126,counter,-120
+datos2.csv,103,2026-04-28 14:33:53,1111,control,-123,0000,control,-124,QUE SE DIC 7,unknown,-118
+datos2.csv,104,2026-04-28 14:33:54,0000,control,-123,QUE SE DICE 128,counter,-120,1111,control,-123
+datos2.csv,105,2026-04-28 14:33:57,QUE SE DICE 129,counter,-119,1111,control,-124,1111,control,-120
+datos2.csv,106,2026-04-28 14:33:58,0000,control,-124,QUE SE DICE 131,counter,-118,1111,control,-120
+datos2.csv,107,2026-04-28 14:33:59,0000,control,-122,QUE SE DICE 132,counter,-119,1111,control,-123
+datos2.csv,108,2026-04-28 14:34:01,0000,control,-119,QUE SE DICE 133,counter,-118,1111,control,-119
+datos2.csv,109,2026-04-28 14:34:03,QUE SE DICE 134,counter,-116,1111,control,-123,QUE SE DICE 135,counter,-118
+datos2.csv,110,2026-04-28 14:34:04,1111,control,-123,0000,control,-123,QUE SE DICE 136,counter,-120
+datos2.csv,111,2026-04-28 14:34:06,1111,control,-121,QUE SE DICE 137,counter,-118,1111,control,-122
+datos2.csv,112,2026-04-28 14:34:07,0000,control,-123,QUE SE DICE 138,counter,-117,1111,control,-120
+datos2.csv,113,2026-04-28 14:34:09,0<,unknown,-123,QUE SE DICE 139,counter,-119,1111,control,-124
+datos2.csv,114,2026-04-28 14:34:11,QUE SE DICE 140,counter,-120,1111,control,-122,QUE SE DICE 141,counter,-119
+datos2.csv,115,2026-04-28 14:34:12,1111,control,-123,0000,control,-124,QUE SE DICE 142,counter,-119
+datos2.csv,116,2026-04-28 14:34:14,1111,control,-124,0000,control,-123,QUE SE DICE 143,counter,-119
+datos2.csv,117,2026-04-28 14:34:15,1111,control,-123,0000,control,-123,QUE SE DICE 144,counter,-119
+datos2.csv,118,2026-04-28 14:34:16,1111,control,-122,QUE SE DICE 145,counter,-120,1111,control,-123
+datos2.csv,119,2026-04-28 14:34:19,QUE SE DICE 146,counter,-119,1111,control,-123,0000,control,-123
+datos2.csv,120,2026-04-28 14:34:20,1=1,unknown,-119,0000,control,-120,1111,control,-123
+datos2.csv,121,2026-04-28 14:34:22,0000,control,-123,1111,control,-122,QUE SE DICE 150,counter,-120
+datos2.csv,122,2026-04-28 14:34:24,1111,control,-121,QUE SE DICE 151,counter,-118,1111,control,-123
+datos2.csv,123,2026-04-28 14:34:27,1111,control,-120,0000,control,-123,QUE SE DICE 153,counter,-119
+datos2.csv,124,2026-04-28 14:34:28,1111,control,-121,0000,control,-121,QUE SE DICE 154,counter,-116
+datos2.csv,125,2026-04-28 14:34:29,1111,control,-122,0000,control,-122,QUE SE DICE 155,counter,-119
+datos2.csv,126,2026-04-28 14:34:31,0000,control,-121,QUE SE DICE 156,counter,-121,1111,control,-124
+datos2.csv,127,2026-04-28 14:34:32,0000,control,-123,QUE SE DICE 157,counter,-116,1111,control,-121
+datos2.csv,128,2026-04-28 14:34:33,0000,control,-122,QUE SE DICE 158,counter,-120,1111,control,-123
+datos2.csv,129,2026-04-28 14:34:35,0000,control,-123,QUE SE DICE 159,counter,-120,0000,control,-122
+datos2.csv,130,2026-04-28 14:34:37,QUE SE DICE 160,counter,-119,1111,control,-123,QUE SE DICE 161,counter,-119
+datos2.csv,131,2026-04-28 14:34:39,1111,control,-120,0000,control,-122,QUE SE DICE 162,counter,-120
+datos2.csv,132,2026-04-28 14:34:40,1111,control,-123,0000,control,-121,QUE SE DICE 163,counter,-119
+datos2.csv,133,2026-04-28 14:34:41,1111,control,-123,QUE SE DICE 164,counter,-119,1111,control,-122
+datos2.csv,134,2026-04-28 14:34:43,0000,control,-123,QUE SE DICE 165,counter,-119,1111,control,-123
+datos2.csv,135,2026-04-28 14:34:44,0000,control,-123,QUE SE DICE 166,counter,-118,1111,control,-120
+datos2.csv,136,2026-04-28 14:34:45,0000,control,-122,QUE SE DICE 167,counter,-116,1111,control,-122
+datos2.csv,137,2026-04-28 14:34:47,0000,control,-123,0000,control,-123,QUE SE DICE 169,counter,-120
+datos2.csv,138,2026-04-28 14:34:49,1111,control,-123,0000,control,-122,QUE SE DICE 170,counter,-119
+datos2.csv,139,2026-04-28 14:34:50,1111,control,-122,0000,control,-121,QUE SE DICE 171,counter,-120
+datos2.csv,140,2026-04-28 14:34:52,1111,control,-123,0000,control,-124,1111,control,-122
+datos2.csv,141,2026-04-28 14:34:53,0000,control,-122,QUE SE DICE 173,counter,-120,1111,control,-120
+datos2.csv,142,2026-04-28 14:34:54,0000,control,-123,QUE SE DICE 174,counter,-120,1111,control,-123
+datos2.csv,143,2026-04-28 14:34:56,0000,control,-121,QUE SE DICE 175,counter,-116,1111,control,-122
+datos2.csv,144,2026-04-28 14:34:58,QUE SE DICE 176,counter,-116,1111,control,-123,0000,control,-120
+datos2.csv,145,2026-04-28 14:34:59,QUE SE DICE 177,counter,-121,1111,control,-122,0000,control,-120
+datos2.csv,146,2026-04-28 14:35:01,QUE SE DICE 178,counter,-118,1111,control,-123,0000,control,-122
+datos2.csv,147,2026-04-28 14:35:02,QUE SE DICE 179,counter,-117,000,numeric,-120,QUE SE DICE 180,counter,-120
+datos2.csv,148,2026-04-28 14:35:03,1111,control,-123,0000,control,-124,QUE SE DICE 181,counter,-117
+datos2.csv,149,2026-04-28 14:35:05,1111,control,-122,QUE SE DICE 182,counter,-120,1111,control,-123
+datos2.csv,150,2026-04-28 14:35:07,QUE SE DICE 183,counter,-119,0000,control,-123,QUE SD0DIOE 1=4,unknown,-116
+datos2.csv,151,2026-04-28 14:35:09,1111,control,-123,0000,control,-123,QUE SE DICE 185,counter,-115
+datos2.csv,152,2026-04-28 14:35:10,1111,control,-122,0000,control,-122,QUE SE DICE 186,counter,-119
+datos2.csv,153,2026-04-28 14:35:11,1111,control,-120,QUE SE DICE 187,counter,-119,1111,control,-123
+datos2.csv,154,2026-04-28 14:35:13,0000,control,-124,QUE SE DICE 188,counter,-120,1111,control,-123
+datos2.csv,155,2026-04-28 14:35:14,0000,control,-123,QUE SE DICE 189,counter,-120,1111,control,-124
+datos2.csv,156,2026-04-28 14:35:17,1111,control,-120,QUE SE DICE 191,counter,-120,1111,control,-120
+datos2.csv,157,2026-04-28 14:35:19,QUE SE DICE 192,counter,-120,1111,control,-123,0000,control,-123
+datos2.csv,158,2026-04-28 14:35:20,QUE SE DICE 193,counter,-119,1111,control,-123,0000,control,-123
+datos2.csv,159,2026-04-28 14:35:22,QUE SE DICE 194,counter,-117,1111,control,-121,QUE SE DICE 195,counter,-119
+datos2.csv,160,2026-04-28 14:35:23,1111,control,-123,QUE SE DICE 196,counter,-119,1111,control,-123
+datos2.csv,161,2026-04-28 14:35:25,0000,control,-123,QUE SE DICE 197,counter,-120,1111,control,-123
+datos2.csv,162,2026-04-28 14:35:26,0000,control,-123,QUE SE DICE 198,counter,-119,1111,control,-123
+datos2.csv,163,2026-04-28 14:35:28,QUE SE DICE 199,counter,-119,1111,control,-122,QUE SE DICE 200,counter,-119
+datos2.csv,164,2026-04-28 14:35:30,1111,control,-122,QUE SE DICE 201,counter,-119,1111,control,-122
+datos2.csv,165,2026-04-28 14:35:31,0000,control,-122,QUE SE DICE 202,counter,-119,1111,control,-122
+datos2.csv,166,2026-04-28 14:35:32,0000,control,-122,QUE SE DICE 203,counter,-119,1111,control,-123
+datos2.csv,167,2026-04-28 14:35:34,0000,control,-124,QUE SE DICE 204,counter,-119,1111,control,-123
+datos2.csv,168,2026-04-28 14:35:35,0000,control,-124,QUE SE DICE 205,counter,-120,1111,control,-123
+datos2.csv,169,2026-04-28 14:35:38,QUE SE DICE 206,counter,-117,1111,control,-123,0000,control,-122
+datos2.csv,170,2026-04-28 14:35:39,QUE SE DICE 207,counter,-120,1111,control,-123,0000,control,-122
+datos2.csv,171,2026-04-28 14:35:40,QUE SE DICE 208,counter,-117,1111,control,-119,0000,control,-123
+datos2.csv,172,2026-04-28 14:35:41,QUE SE DICE 209,counter,-120,1111,control,-124,0000,control,-122
+datos2.csv,173,2026-04-28 14:35:43,QUE SE DICE 210,counter,-119,1111,control,-123,0000,control,-120
+datos2.csv,174,2026-04-28 14:35:44,QUE SE DICE 211,counter,-118,=,unknown,-120,QUE SE DICE 212,counter,-120
+datos2.csv,175,2026-04-28 14:35:45,1111,control,-123,QUE SE DICE 213,counter,-118,1111,control,-123
+datos2.csv,176,2026-04-28 14:35:47,0000,control,-123,QUE SE DICE 215,counter,-119,1111,control,-124
+datos2.csv,177,2026-04-28 14:35:51,pF uAIFbr16,unknown,-117,111,numeric,-123,0000,control,-123
+datos2.csv,178,2026-04-28 14:35:52,QUE SE DICE 217,counter,-118,1111,control,-123,0000,control,-123
+datos2.csv,179,2026-04-28 14:35:53,QUE SE DICE 218,counter,-119,1111,control,-123,0000,control,-123
+datos2.csv,180,2026-04-28 14:35:55,QUE SE DICE 219,counter,-119,1111,control,-122,0000,control,-123
+datos2.csv,181,2026-04-28 14:35:56,QUE SE DICE 220,counter,-119,0000,control,-123,QUE SE DICE 221,counter,-120
+datos2.csv,182,2026-04-28 14:35:57,1111,control,-122,0000,control,-122,QUE SE DICE 222,counter,-120
+datos2.csv,183,2026-04-28 14:35:59,0000,control,-123,QUE SE DICE 223,counter,-119,1111,control,-122
+datos2.csv,184,2026-04-28 14:36:00,0000,control,-123,QUE SE DICE 224,counter,-120,1111,control,-124
+datos2.csv,185,2026-04-28 14:36:01,0000,control,-122,QUE SE DICE 225,counter,-119,1111,control,-122
+datos2.csv,186,2026-04-28 14:36:03,0000,control,-122,QUE SE DICE 226,counter,-120,0000,control,-122
+datos2.csv,187,2026-04-28 14:36:05,QUE SE DICE 227,counter,-118,1111,control,-122,0000,control,-122
+datos2.csv,188,2026-04-28 14:36:06,1111,control,-119,QUE SE DICE 229,counter,-119,1111,control,-123
+datos2.csv,189,2026-04-28 14:36:09,UM S% tBE 3 ),unknown,-117,0000,control,-122,QUE SE DICE 231,counter,-119
+datos2.csv,190,2026-04-28 14:36:10,1111,control,-124,QWe SE`DICE 232,unknown,-115,1111,control,-122
+datos2.csv,191,2026-04-28 14:36:13,QUE SE DICE 233,counter,-121,1111,control,-123,0000,control,-124
+datos2.csv,192,2026-04-28 14:36:14,QUE SE DICE 234,counter,-120,1111,control,-123,0000,control,-122
+datos2.csv,193,2026-04-28 14:36:16,QUE SE DICE 23,counter,-118,111,numeric,-122,0000,control,-122
+datos2.csv,194,2026-04-28 14:36:17,QUEpW pDICE 236,unknown,-117,1111,control,-120,0000,control,-123
+datos2.csv,195,2026-04-28 14:36:18,QUTSO DICE 237,unknown,-116,0000,control,-122,QUE SE DICE 238,counter,-119
+datos2.csv,196,2026-04-28 14:36:19,1111,control,-122,0000,control,-123,QUE SE DICE 239,counter,-119
+datos2.csv,197,2026-04-28 14:36:21,0000,control,-123,QUE SE DICE 240,counter,-120,1111,control,-123
+datos2.csv,198,2026-04-28 14:36:23,QUE SE DICE 241,counter,-118,1111,control,-119,0000,control,-120
+datos2.csv,199,2026-04-28 14:36:25,QUE SE DICE 242,counter,-119,1111,control,-123,0000,control,-121
+datos2.csv,200,2026-04-28 14:36:26,1111,control,-119,0000,control,-119,QUE SE DICE 244,counter,-119
+datos2.csv,201,2026-04-28 14:36:27,1111,control,-123,0000,control,-120,QUE SE DICE 245,counter,-119
+datos2.csv,202,2026-04-28 14:36:29,1111,control,-123,,,,,,
+datos3.csv,0,2026-04-28 14:37:43,QUE SE DICE 0,counter,-118,1111,control,-121,0000,control,-122
+datos3.csv,1,2026-04-28 14:37:44,QUE SE DICE 1,counter,-118,1111,control,-122,0000,control,-122
+datos3.csv,2,2026-04-28 14:37:45,QUE SE DICE 0,counter,-118,1111,control,-119,0000,control,-119
+datos3.csv,3,2026-04-28 14:37:46,QUE SE DICE 1,counter,-119,1111,control,-122,0000,control,-120
+datos3.csv,4,2026-04-28 14:37:48,QUE SE DICE 2,counter,-119,1111,control,-123,0000,control,-122
+datos3.csv,5,2026-04-28 14:37:49,QUE SE DICE 3,counter,-115,1111,control,-122,0000,control,-122
+datos3.csv,6,2026-04-28 14:37:50,QUE SE DICE 4,counter,-117,1111,control,-122,0000,control,-122
+datos3.csv,7,2026-04-28 14:37:52,QUE SE DICE 5,counter,-119,1111,control,-123,0000,control,-122
+datos3.csv,8,2026-04-28 14:37:53,QUE SE DICE 6,counter,-119,1111,control,-122,0000,control,-123
+datos3.csv,9,2026-04-28 14:37:54,QUE SE DICE 7,counter,-118,1111,control,-120,0000,control,-120
+datos3.csv,10,2026-04-28 14:37:56,QUE SE DICE 8,counter,-116,1111,control,-119,0000,control,-119
+datos3.csv,11,2026-04-28 14:37:57,QUE SE DICE 9,counter,-118,1111,control,-122,0000,control,-122
+datos3.csv,12,2026-04-28 14:37:58,QUE SE DICE 10,counter,-118,1111,control,-122,0000,control,-120
+datos3.csv,13,2026-04-28 14:37:59,QUE SE DICE 11,counter,-118,1111,control,-122,0000,control,-122
+datos3.csv,14,2026-04-28 14:38:01,QUE SE DICE 12,counter,-116,1111,control,-121,0000,control,-121
+datos3.csv,15,2026-04-28 14:38:02,QUE SE DICE 13,counter,-118,1111,control,-121,0000,control,-122
+datos3.csv,16,2026-04-28 14:38:03,QUE SE DICE 14,counter,-119,1111,control,-123,0000,control,-122
+datos3.csv,17,2026-04-28 14:38:05,QUE SE DICE 15,counter,-119,1111,control,-122,QUE SE DICE 16,counter,-117
+datos3.csv,18,2026-04-28 14:38:06,1111,control,-121,0000,control,-122,QUE SE DICE 17,counter,-118
+datos3.csv,19,2026-04-28 14:38:07,1111,control,-122,0000,control,-122,QUE SE DICE 18,counter,-118
+datos3.csv,20,2026-04-28 14:38:09,1111,control,-122,0000,control,-122,QUE SE DICE 19,counter,-119
+datos3.csv,21,2026-04-28 14:38:10,1111,control,-123,QUE SE DICE 20,counter,-116,1111,control,-121
+datos3.csv,22,2026-04-28 14:38:11,0000,control,-122,QUE SE DICE 21,counter,-117,1111,control,-122
+datos3.csv,23,2026-04-28 14:38:13,0000,control,-122,QUE SE DICE 22,counter,-119,1111,control,-119
+datos3.csv,24,2026-04-28 14:38:14,0000,control,-122,QUE SE DICE 23,counter,-118,1111,control,-120
+datos3.csv,25,2026-04-28 14:38:15,0000,control,-122,QUE SE DICE 24,counter,-116,1111,control,-122
+datos3.csv,26,2026-04-28 14:38:17,0000,control,-121,QUE SE DICE 25,counter,-119,1111,control,-120
+datos3.csv,27,2026-04-28 14:38:18,0000,control,-122,QUE SE DICE 26,counter,-115,1111,control,-123
+datos3.csv,28,2026-04-28 14:38:19,0000,control,-122,QUE SE DICE 27,counter,-119,1111,control,-123
+datos3.csv,29,2026-04-28 14:38:21,0000,control,-122,QUE SE DICE 28,counter,-118,1111,control,-122
+datos3.csv,30,2026-04-28 14:38:22,0000,control,-122,QUE SE DICE 29,counter,-119,1111,control,-122
+datos3.csv,31,2026-04-28 14:38:23,0000,control,-119,QUE SE DICE 30,counter,-118,1111,control,-122
+datos3.csv,32,2026-04-28 14:38:25,0000,control,-122,QUE SE DICE 31,counter,-116,1111,control,-119
+datos3.csv,33,2026-04-28 14:38:26,0000,control,-120,QUE SE DICE 32,counter,-119,1111,control,-122
+datos3.csv,34,2026-04-28 14:38:27,0000,control,-120,QUE SE DICE 33,counter,-118,1111,control,-122
+datos3.csv,35,2026-04-28 14:38:28,0000,control,-122,QUE SE DICE 34,counter,-119,1111,control,-122
+datos3.csv,36,2026-04-28 14:38:30,0000,control,-122,QUE SE DICE 35,counter,-117,1111,control,-120
+datos3.csv,37,2026-04-28 14:38:31,0000,control,-122,QUE SE DICE 36,counter,-119,1111,control,-119
+datos3.csv,38,2026-04-28 14:38:32,0000,control,-122,QUE SE DICE 37,counter,-119,1111,control,-122
+datos3.csv,39,2026-04-28 14:38:34,0000,control,-121,QUE SE DICE 38,counter,-117,1111,control,-120
+datos3.csv,40,2026-04-28 14:38:35,0000,control,-122,QUE SE DICE 39,counter,-116,1111,control,-122
+datos3.csv,41,2026-04-28 14:38:36,0000,control,-121,QUE SE DICE 40,counter,-115,1111,control,-122
+datos3.csv,42,2026-04-28 14:38:38,0000,control,-122,QUE SE DICE 41,counter,-119,1111,control,-122
+datos3.csv,43,2026-04-28 14:38:39,0000,control,-121,QUE SE DICE 42,counter,-118,1111,control,-122
+datos3.csv,44,2026-04-28 14:38:40,0000,control,-122,QUE SE DICE 43,counter,-119,1111,control,-122
+datos3.csv,45,2026-04-28 14:38:42,0000,control,-121,QUE SE DICE 44,counter,-117,1111,control,-119
+datos3.csv,46,2026-04-28 14:38:43,0000,control,-121,QUE SE DICE 45,counter,-116,1111,control,-122
+datos3.csv,47,2026-04-28 14:38:44,0000,control,-122,QUE SE DICE 46,counter,-119,1111,control,-123
+datos3.csv,48,2026-04-28 14:38:46,0000,control,-122,QUE SE DICE 47,counter,-115,1111,control,-122
+datos3.csv,49,2026-04-28 14:38:47,0000,control,-120,QUE SE DICE 48,counter,-118,1111,control,-122
+datos3.csv,50,2026-04-28 14:38:48,0000,control,-122,QUE SE DICE 49,counter,-119,1111,control,-119
+datos3.csv,51,2026-04-28 14:38:49,0000,control,-122,QUE SE DICE 50,counter,-119,1111,control,-123
+datos3.csv,52,2026-04-28 14:38:51,0000,control,-122,QUE SE DICE 51,counter,-117,1111,control,-123
+datos3.csv,53,2026-04-28 14:38:52,0000,control,-123,QUE SE DICE 52,counter,-116,1111,control,-119
+datos3.csv,54,2026-04-28 14:38:53,0000,control,-121,QUE SE DICE 53,counter,-118,1111,control,-121
+datos3.csv,55,2026-04-28 14:38:55,0000,control,-119,QUE SE DICE 54,counter,-117,1111,control,-119
+datos3.csv,56,2026-04-28 14:38:56,0000,control,-120,QUE SE DICE 55,counter,-117,1111,control,-120
+datos3.csv,57,2026-04-28 14:38:57,0000,control,-121,QUE SE DICE 56,counter,-118,1111,control,-122
+datos3.csv,58,2026-04-28 14:38:59,0000,control,-121,QUE SE DICE 57,counter,-118,1111,control,-121
+datos3.csv,59,2026-04-28 14:39:00,0000,control,-121,QUE SE DICE 58,counter,-118,1111,control,-120
+datos3.csv,60,2026-04-28 14:39:01,0000,control,-121,QUE SE DICE 59,counter,-117,1111,control,-121
+datos3.csv,61,2026-04-28 14:39:03,0000,control,-121,QUE SE DICE 60,counter,-119,1111,control,-122
+datos3.csv,62,2026-04-28 14:39:05,QUE SE DICE 61,counter,-116,1111,control,-122,0000,control,-121
+datos3.csv,63,2026-04-28 14:39:06,QUE SE DICE 62,counter,-118,1111,control,-120,0000,control,-121
+datos3.csv,64,2026-04-28 14:39:08,QUE SE DICE 63,counter,-119,1111,control,-120,0000,control,-120
+datos3.csv,65,2026-04-28 14:39:09,QUE SE DICE 64,counter,-118,1111,control,-121,0000,control,-121
+datos3.csv,66,2026-04-28 14:39:10,QUE SE DICE 65,counter,-118,1111,control,-122,0000,control,-121
+datos3.csv,67,2026-04-28 14:39:12,QUE SE DICE 66,counter,-116,1111,control,-120,0000,control,-121
+datos3.csv,68,2026-04-28 14:39:13,QUE SE DICE 67,counter,-116,1111,control,-120,0000,control,-121
+datos3.csv,69,2026-04-28 14:39:14,QUE SE DICE 68,counter,-117,1111,control,-122,QUE SE DICE 69,counter,-119
+datos3.csv,70,2026-04-28 14:39:16,1111,control,-121,QUE SE DICE 70,counter,-119,1111,control,-121
+datos3.csv,71,2026-04-28 14:39:17,0000,control,-122,QUE SE DICE 71,counter,-116,1111,control,-121
+datos3.csv,72,2026-04-28 14:39:18,0000,control,-121,QUE SE DICE 72,counter,-116,1111,control,-121
+datos3.csv,73,2026-04-28 14:39:21,QUE SE DICE 73,counter,-117,1111,control,-119,0000,control,-119
+datos3.csv,74,2026-04-28 14:39:22,QUE SE DICE 74,counter,-117,1111,control,-121,0000,control,-120
+datos3.csv,75,2026-04-28 14:39:23,QUE SE DICE 75,counter,-115,1111,control,-120,QUE SE DICE 76,counter,-118
+datos3.csv,76,2026-04-28 14:39:25,1111,control,-121,0000,control,-122,QUE SE DICE 77,counter,-118
+datos3.csv,77,2026-04-28 14:39:26,1111,control,-123,0000,control,-122,QUE SE DICE 78,counter,-119
+datos3.csv,78,2026-04-28 14:39:27,1111,control,-122,0000,control,-123,QUE SE DICE 79,counter,-118
+datos3.csv,79,2026-04-28 14:39:29,1111,control,-122,0000,control,-121,QUE SE DICE 80,counter,-119
+datos3.csv,80,2026-04-28 14:39:30,1111,control,-121,0000,control,-121,QUE SE DICE 81,counter,-119
+datos3.csv,81,2026-04-28 14:39:31,1111,control,-120,0000,control,-119,QUE SE DICE 82,counter,-119
+datos3.csv,82,2026-04-28 14:39:33,1111,control,-123,0000,control,-120,QUE SE DICE 83,counter,-116
+datos3.csv,83,2026-04-28 14:39:34,1111,control,-122,0000,control,-123,QUE SE DICE 84,counter,-119
+datos3.csv,84,2026-04-28 14:39:35,1111,control,-123,0000,control,-122,QUE SE DICE 85,counter,-118
+datos3.csv,85,2026-04-28 14:39:37,1111,control,-121,0000,control,-121,QUE SE DICE 86,counter,-116
+datos3.csv,86,2026-04-28 14:39:38,1111,control,-122,0000,control,-122,QUE SE DICE 87,counter,-119
+datos3.csv,87,2026-04-28 14:39:39,1111,control,-123,QUE SE DICE 88,counter,-115,1111,control,-122
+datos3.csv,88,2026-04-28 14:39:41,0000,control,-119,QUE SE DICE 89,counter,-119,1111,control,-122
+datos3.csv,89,2026-04-28 14:39:42,0000,control,-122,QUE SE DICE 90,counter,-118,1111,control,-121
+datos3.csv,90,2026-04-28 14:39:43,0000,control,-121,QUE SE DICE 91,counter,-118,1111,control,-122
+datos3.csv,91,2026-04-28 14:39:45,0000,control,-120,QUE SE DICE 92,counter,-119,1111,control,-122
+datos3.csv,92,2026-04-28 14:39:47,QUE SE DICE 93,counter,-117,1111,control,-122,0000,control,-121
+datos3.csv,93,2026-04-28 14:39:48,QUE SE DICE 94,counter,-119,1111,control,-120,0000,control,-120
+datos3.csv,94,2026-04-28 14:39:50,QUE SE DICE 95,counter,-118,1111,control,-121,0000,control,-121
+datos3.csv,95,2026-04-28 14:39:51,QUE SE DICE 96,counter,-119,1111,control,-122,0000,control,-121
+datos3.csv,96,2026-04-28 14:39:52,QUE SE DICE 97,counter,-119,1111,control,-122,0000,control,-121
+datos3.csv,97,2026-04-28 14:39:54,QUE SE DICE 98,counter,-118,1111,control,-122,0000,control,-121
+datos3.csv,98,2026-04-28 14:39:55,QUE SE DICE 99,counter,-117,1111,control,-123,0000,control,-120
+datos3.csv,99,2026-04-28 14:39:56,QUE SE DICE 100,counter,-118,1111,control,-122,0000,control,-122
+datos3.csv,100,2026-04-28 14:39:57,QUE SE DICE 101,counter,-117,1111,control,-122,0000,control,-121
+datos3.csv,101,2026-04-28 14:39:59,QUE SE DICE 102,counter,-117,1111,control,-119,0000,control,-119
+datos3.csv,102,2026-04-28 14:40:00,QUE SE DICE 103,counter,-118,1111,control,-122,0000,control,-122
+datos3.csv,103,2026-04-28 14:40:01,QUE SE DICE 104,counter,-119,1111,control,-122,0000,control,-120
+datos3.csv,104,2026-04-28 14:40:03,QUE SE DICE 105,counter,-115,1111,control,-122,0000,control,-122
+datos3.csv,105,2026-04-28 14:40:04,QUE SE DICE 106,counter,-119,1111,control,-122,QUE SE DICE 107,counter,-119
+datos3.csv,106,2026-04-28 14:40:05,1111,control,-122,0000,control,-122,QUE SE DICE 108,counter,-116
+datos3.csv,107,2026-04-28 14:40:07,1111,control,-122,0000,control,-122,QUE SE DICE 109,counter,-116
+datos3.csv,108,2026-04-28 14:40:08,1111,control,-122,0000,control,-121,QUE SE DICE 110,counter,-118
+datos3.csv,109,2026-04-28 14:40:09,1111,control,-119,QUE SE DICE 111,counter,-119,1111,control,-123
+datos3.csv,110,2026-04-28 14:40:11,0000,control,-119,QUE SE DICE 112,counter,-118,1111,control,-123
+datos3.csv,111,2026-04-28 14:40:12,0000,control,-121,QUE SE DICE 113,counter,-117,1111,control,-120
+datos3.csv,112,2026-04-28 14:40:13,0000,control,-122,QUE SE DICE 114,counter,-119,1111,control,-123
+datos3.csv,113,2026-04-28 14:40:15,0000,control,-124,QUE SE DICE 115,counter,-119,1111,control,-123
+datos3.csv,114,2026-04-28 14:40:16,0000,control,-122,QUE SE DICE 116,counter,-116,1111,control,-122
+datos3.csv,115,2026-04-28 14:40:17,0000,control,-122,QUE SE DICE 117,counter,-118,1111,control,-119
+datos3.csv,116,2026-04-28 14:40:19,0000,control,-121,QUE SE DICE 118,counter,-117,1111,control,-122
+datos3.csv,117,2026-04-28 14:40:20,0000,control,-122,QUE SE DICE 119,counter,-119,1111,control,-122
+datos3.csv,118,2026-04-28 14:40:21,0000,control,-122,QUE SE DICE 120,counter,-119,1111,control,-120
+datos3.csv,119,2026-04-28 14:40:23,0000,control,-122,QUE SE DICE 121,counter,-118,1111,control,-123
+datos3.csv,120,2026-04-28 14:40:24,0000,control,-122,QUE SE DICE 122,counter,-118,1111,control,-120
+datos3.csv,121,2026-04-28 14:40:25,0000,control,-121,QUE SE DICE 123,counter,-119,1111,control,-122
+datos3.csv,122,2026-04-28 14:40:26,0000,control,-122,QUE SE DICE 124,counter,-118,1111,control,-121
+datos3.csv,123,2026-04-28 14:40:28,0000,control,-121,QUE SE DICE 125,counter,-118,1111,control,-122
+datos3.csv,124,2026-04-28 14:40:29,0000,control,-121,QUE SE DICE 126,counter,-119,1111,control,-122
+datos3.csv,125,2026-04-28 14:40:30,0000,control,-121,QUE SE DICE 127,counter,-118,1111,control,-120
+datos3.csv,126,2026-04-28 14:40:33,QUE SE DICE 128,counter,-118,1111,control,-122,0000,control,-121
+datos3.csv,127,2026-04-28 14:40:34,QUE SE DICE 129,counter,-119,1111,control,-122,0000,control,-123
+datos3.csv,128,2026-04-28 14:40:35,QUE SE DICE 130,counter,-118,1111,control,-121,QUE SE DICE 131,counter,-119
+datos3.csv,129,2026-04-28 14:40:37,1111,control,-122,0000,control,-119,QUE SE DICE 132,counter,-118
+datos3.csv,130,2026-04-28 14:40:38,1111,control,-123,QUE SE DICE 133,counter,-118,1111,control,-119
+datos3.csv,131,2026-04-28 14:40:40,0000,control,-122,QUE SE DICE 134,counter,-119,1111,control,-120
+datos3.csv,132,2026-04-28 14:40:41,0000,control,-122,QUE SE DICE 135,counter,-118,1111,control,-122
+datos3.csv,133,2026-04-28 14:40:42,0000,control,-122,QUE SE DICE 136,counter,-117,1111,control,-120
+datos3.csv,134,2026-04-28 14:40:44,0000,control,-121,QUE SE DICE 137,counter,-119,1111,control,-120
+datos3.csv,135,2026-04-28 14:40:45,0000,control,-119,QUE SE DICE 138,counter,-119,1111,control,-122
+datos3.csv,136,2026-04-28 14:40:46,0000,control,-121,QUE SE DICE 139,counter,-119,1111,control,-121
+datos3.csv,137,2026-04-28 14:40:49,QUE SE DICE 140,counter,-119,1111,control,-123,0000,control,-123
+datos3.csv,138,2026-04-28 14:40:50,QUE SE DICE 141,counter,-117,1111,control,-120,0000,control,-121
+datos3.csv,139,2026-04-28 14:40:51,QUE SE DICE 142,counter,-117,1111,control,-123,QUEM DICE 143,unknown,-115
+datos3.csv,140,2026-04-28 14:40:53,1111,control,-114,QUE SE DICE 144,counter,-110,1111,control,-115
+datos3.csv,141,2026-04-28 14:40:54,0000,control,-122,1eM S EK @=5m,unknown,-116,1111,control,-122
+datos3.csv,142,2026-04-28 14:40:55,0000,control,-123,QUE SE DICE 146,counter,-116,1111,control,-122
+datos3.csv,143,2026-04-28 14:40:58,QUE SE DICE 147,counter,-120,1111,control,-123,0000,control,-124
+datos3.csv,144,2026-04-28 14:40:59,QUE SE DICE 148,counter,-107,1111,control,-112,0000,control,-110
+datos3.csv,145,2026-04-28 14:41:00,QUE SE DICE 149,counter,-119,1111,control,-123,QUE SE DICE 150,counter,-119
+datos3.csv,146,2026-04-28 14:41:02,1111,control,-123,0000,control,-123,QUE SE DICE 151,counter,-117
+datos3.csv,147,2026-04-28 14:41:03,1111,control,-123,0000,control,-122,QUE SE DICE 152,counter,-120
+datos3.csv,148,2026-04-28 14:41:04,1111,control,-123,0000,control,-122,QUE SE DICE 153,counter,-118
+datos3.csv,149,2026-04-28 14:41:06,1111,control,-121,QUE SE DICE 154,counter,-118,1111,control,-122
+datos3.csv,150,2026-04-28 14:41:08,QUE SE DICE 155,counter,-120,1111,control,-121,0000,control,-122
+datos3.csv,151,2026-04-28 14:41:10,QUE SE DICE 156,counter,-117,1111,control,-120,QUE SE DICE 157,counter,-119
+datos3.csv,152,2026-04-28 14:41:11,1111,control,-122,QUE SE DICE 158,counter,-118,1111,control,-122
+datos3.csv,153,2026-04-28 14:41:12,0000,control,-122,QUE SE DICE 159,counter,-117,1111,control,-123
+datos3.csv,154,2026-04-28 14:41:14,0000,control,-123,QUE SE DICE 160,counter,-119,1111,control,-119
+datos3.csv,155,2026-04-28 14:41:15,0000,control,-120,QUE SE DICE 161,counter,-120,1111,control,-119
+datos3.csv,156,2026-04-28 14:41:17,QUE SE DICE 162,counter,-117,1111,control,-123,0000,control,-123
+datos3.csv,157,2026-04-28 14:41:19,QUE SE DICE 163,counter,-116,1111,control,-121,0000,control,-122
+datos3.csv,158,2026-04-28 14:41:20,QUE SE DICE 164,counter,-119,1111,control,-121,0000,control,-123
+datos3.csv,159,2026-04-28 14:41:21,QUE SE DICE 165,counter,-119,1111,control,-122,0000,control,-123
+datos3.csv,160,2026-04-28 14:41:23,QUE SE DICE 166,counter,-116,1111,control,-122,0000,control,-123
+datos3.csv,161,2026-04-28 14:41:24,QUE SE DICE 167,counter,-120,1111,control,-123,0000,control,-123
+datos3.csv,162,2026-04-28 14:41:25,QUE SE DICE 168,counter,-119,1111,control,-123,0000,control,-122
+datos3.csv,163,2026-04-28 14:41:27,QUE SE DICE 169,counter,-119,1111,control,-122,0000,control,-122
+datos3.csv,164,2026-04-28 14:41:28,QUE SE DICE 170,counter,-119,1111,control,-122,0000,control,-123
+datos3.csv,165,2026-04-28 14:41:29,QUE SE DICE 171,counter,-121,1111,control,-121,0000,control,-123
+datos3.csv,166,2026-04-28 14:41:31,QUE SE DICE 172,counter,-120,1111,control,-119,0000,control,-123
+datos3.csv,167,2026-04-28 14:41:32,QUE SE DICE 173,counter,-117,1111,control,-122,0000,control,-122
+datos3.csv,168,2026-04-28 14:41:33,QUE SE DICE 174,counter,-116,1111,control,-123,0000,control,-121
+datos3.csv,169,2026-04-28 14:41:34,QUE SE DICE 175,counter,-119,1111,control,-122,0000,control,-123
+datos3.csv,170,2026-04-28 14:41:36,QUE SE DICE 176,counter,-116,1111,control,-120,QUE SE DICE 177,counter,-119
+datos3.csv,171,2026-04-28 14:41:37,1111,control,-121,0000,control,-123,QUE SE DICE 178,counter,-119
+datos3.csv,172,2026-04-28 14:41:38,1111,control,-123,0000,control,-123,QUE SE DICE 179,counter,-120
+datos3.csv,173,2026-04-28 14:41:40,1111,control,-120,0000,control,-122,QUE SE DICE 180,counter,-120
+datos3.csv,174,2026-04-28 14:41:41,1111,control,-123,QUE SE DICE 181,counter,-118,1111,control,-123
+datos3.csv,175,2026-04-28 14:41:44,QUE SE DICE 182,counter,-118,1111,control,-123,0000,control,-122
+datos3.csv,176,2026-04-28 14:41:45,QUE SE DICE 183,counter,-117,1111,control,-122,0000,control,-122
+datos3.csv,177,2026-04-28 14:41:46,QUE SE DICE 184,counter,-120,1111,control,-123,0000,control,-123
+datos3.csv,178,2026-04-28 14:41:48,QUE SE DICE 185,counter,-116,1111,control,-121,0000,control,-118
+datos3.csv,179,2026-04-28 14:41:49,QUE SE DICE 186,counter,-120,1111,control,-121,QUE SE DICE 187,counter,-119
+datos3.csv,180,2026-04-28 14:41:50,1111,control,-124,QUE SE DICE 188,counter,-119,1111,control,-123
+datos3.csv,181,2026-04-28 14:41:52,0000,control,-124,QUE SE DICE 189,counter,-120,1111,control,-122
+datos3.csv,182,2026-04-28 14:41:53,0000,control,-123,QUE SE DICE 190,counter,-119,1111,control,-122
+datos3.csv,183,2026-04-28 14:41:54,0000,control,-123,QUE SE DICE 191,counter,-118,1111,control,-122
+datos3.csv,184,2026-04-28 14:41:56,0000,control,-122,QUE SE DICE 192,counter,-116,1111,control,-123
+datos3.csv,185,2026-04-28 14:41:57,0000,control,-123,QUE SE DICE 193,counter,-118,1111,control,-120
+datos3.csv,186,2026-04-28 14:41:59,QUE SE DICE 194,counter,-119,1111,control,-123,QUE SE DICE 195,counter,-116
+datos3.csv,187,2026-04-28 14:42:01,1111,control,-122,0000,control,-123,QUE SE DICE 196,counter,-119
+datos3.csv,188,2026-04-28 14:42:02,1111,control,-122,QUE SE DICE 197,counter,-119,1111,control,-121
+datos3.csv,189,2026-04-28 14:42:03,0000,control,-124,QUE SE DICE 198,counter,-119,1111,control,-121
+datos3.csv,190,2026-04-28 14:42:05,0000,control,-121,QUE SE DICE 199,counter,-120,1111,control,-122
+datos3.csv,191,2026-04-28 14:42:06,0000,control,-120,QUE SE DICE 200,counter,-119,1111,control,-122
+datos3.csv,192,2026-04-28 14:42:07,0000,control,-123,QUE SE DICE 201,counter,-118,1111,control,-122
+datos3.csv,193,2026-04-28 14:42:09,0000,control,-122,QUE SE DICE 202,counter,-120,1111,control,-124
+datos3.csv,194,2026-04-28 14:42:11,0000,control,-123,QUE SE DICE 204,counter,-113,1111,control,-117
+datos3.csv,195,2026-04-28 14:42:13,0000,control,-115,QUE SE DICE 205,counter,-112,1111,control,-116
+datos3.csv,196,2026-04-28 14:42:14,0000,control,-115,QUE SE DICE 206,counter,-111,1111,control,-116
+datos3.csv,197,2026-04-28 14:42:15,0000,control,-115,QUE SE DICE 207,counter,-112,1111,control,-116
+datos3.csv,198,2026-04-28 14:42:17,0000,control,-115,QUE SE DICE 208,counter,-112,1111,control,-115
+datos3.csv,199,2026-04-28 14:42:18,0000,control,-114,QUE SE DICE 209,counter,-112,1111,control,-115
+datos3.csv,200,2026-04-28 14:42:19,0000,control,-115,QUE SE DICE 210,counter,-118,1111,control,-120
+datos3.csv,201,2026-04-28 14:42:22,QUE SE DICE 211,counter,-119,1111,control,-122,0000,control,-122
+datos3.csv,202,2026-04-28 14:42:23,QUE SE DICE 212,counter,-118,1111,control,-123,0000,control,-123
+datos3.csv,203,2026-04-28 14:42:24,QUE SE DICE 213,counter,-118,1111,control,-124,QUE SE DICE 214,counter,-120
+datos3.csv,204,2026-04-28 14:42:26,1111,control,-123,0000,control,-122,QUE SE DICE 215,counter,-120
+datos3.csv,205,2026-04-28 14:42:27,19q,unknown,-121,QUE SE DICE 216,counter,-119,1111,control,-122
+datos3.csv,206,2026-04-28 14:42:30,QUE SE DICE 217,counter,-116,1111,control,-121,0000,control,-123
+datos3.csv,207,2026-04-28 14:42:31,QUE SE DICE 218,counter,-120,1111,control,-120,QUE SE DICE 219,counter,-119
+datos3.csv,208,2026-04-28 14:42:32,1111,control,-122,0000,control,-120,QUE SE DICE 220,counter,-119
+datos3.csv,209,2026-04-28 14:42:34,1111,control,-122,QUE SE DICE 221,counter,-118,1-,unknown,-120
+datos3.csv,210,2026-04-28 14:42:35,0000,control,-123,QUE SE DICE 222,counter,-118,1111,control,-124
+datos4.csv,0,2026-04-28 14:44:18,QUE SE DICE 0,counter,-113,1111,control,-117,0000,control,-109
+datos4.csv,1,2026-04-28 14:44:19,QUE SE DICE 1,counter,-116,0000,control,-116,QUE SE DICE 2,counter,-110
+datos4.csv,2,2026-04-28 14:44:20,1111,control,-113,0000,control,-119,QUE SE DICE 0,counter,-109
+datos4.csv,3,2026-04-28 14:44:21,1111,control,-114,0000,control,-113,QUE SE DICE 1,counter,-114
+datos4.csv,4,2026-04-28 14:44:22,1111,control,-117,0000,control,-116,QUE SE DICE 2,counter,-116
+datos4.csv,5,2026-04-28 14:44:23,1111,control,-120,0000,control,-120,!,unknown,-124
+datos4.csv,6,2026-04-28 14:44:25,0000,control,-120,QUE SE DICE 4,counter,-119,1111,control,-123
+datos4.csv,7,2026-04-28 14:44:27,QUE SE DICE 5,counter,-120,qq!,unknown,-121,0000,control,-124
+datos4.csv,8,2026-04-28 14:44:31,QUE SE DICE 8,counter,-109,1111,control,-113,0000,control,-113
+datos4.csv,9,2026-04-28 14:44:33,QUE SE DICE 9,counter,-109,1111,control,-113,0000,control,-113
+datos4.csv,10,2026-04-28 14:44:34,QUE SE DICE 10,counter,-109,1111,control,-113,0000,control,-113
+datos4.csv,11,2026-04-28 14:44:35,QUE SE DICE 11,counter,-109,1111,control,-114,QUE SE DICE 12,counter,-107
+datos4.csv,12,2026-04-28 14:44:37,1111,control,-112,0000,control,-113,QUE SE DICE 13,counter,-108
+datos4.csv,13,2026-04-28 14:44:38,1111,control,-113,0000,control,-113,QUE SE DICE 14,counter,-108
+datos4.csv,14,2026-04-28 14:44:39,1111,control,-113,0000,control,-113,QUE SE DICE 15,counter,-109
+datos4.csv,15,2026-04-28 14:44:41,1111,control,-113,0000,control,-113,QUE SE DICE 16,counter,-109
+datos4.csv,16,2026-04-28 14:44:42,1111,control,-113,0000,control,-113,QUE SE DICE 17,counter,-108
+datos4.csv,17,2026-04-28 14:44:43,1111,control,-113,0000,control,-112,QUE SE DICE 18,counter,-108
+datos4.csv,18,2026-04-28 14:44:44,1111,control,-113,0000,control,-113,QUE SE DICE 19,counter,-108
+datos4.csv,19,2026-04-28 14:44:46,1111,control,-113,0000,control,-112,QUE SE DICE 20,counter,-119
+datos4.csv,20,2026-04-28 14:44:47,1111,control,-124,QUE SE DICu,unknown,-116,1111,control,-122
+datos4.csv,21,2026-04-28 14:44:49,0000,control,-123,QUE SE $/%E 22,unknown,-119,1==,unknown,-122
+datos4.csv,22,2026-04-28 14:44:52,1 1a,unknown,-119,QUE SE DICE 26,counter,-121,1111,control,-124
+datos4.csv,23,2026-04-28 14:44:56,QUE SE DICE 27,counter,-120,1111,control,-122,QUE SE DICE 28,counter,-119
+datos4.csv,24,2026-04-28 14:44:58,1 9,unknown,-122,QUE SE DICE 29,counter,-120,1111,control,-123
+datos4.csv,25,2026-04-28 14:45:00,QUE SE DICE 30,counter,-120,1111,control,-120,QUE SE DICE 1,counter,-119
+datos4.csv,26,2026-04-28 14:45:01,1111,control,-123,0000,control,-123,1111,control,-122
+datos4.csv,27,2026-04-28 14:45:04,QUE SE DICE 33,counter,-119,1111,control,-120,QUE SE DICE 34,counter,-118
+datos4.csv,28,2026-04-28 14:45:06,0000,control,-117,QUE SE DICE 35,counter,-120,QDE SE LAE 36,unknown,-119
+datos4.csv,29,2026-04-28 14:45:11,1111,control,-123,QUE SE DIaE 9,unknown,-120,1111,control,-123
+datos4.csv,30,2026-04-28 14:45:13,QUE SE DICE 40,counter,-119,1111,control,-124,QUE SE DICE 41,counter,-119
+datos4.csv,31,2026-04-28 14:45:15,1111,control,-124,0000,control,-121,11=,unknown,-120
+datos4.csv,32,2026-04-28 14:45:17,0000,control,-124,QUE SE DICE 45,counter,-118,1111,control,-123
+datos4.csv,33,2026-04-28 14:45:20,0000,control,-124,QUE SE DICE 46,counter,-118,1111,control,-123
+datos4.csv,34,2026-04-28 14:45:21,0000,control,-123,QUE SE DICE 47,counter,-119,1111,control,-123
+datos4.csv,35,2026-04-28 14:45:24,QUE SE DICE 48,counter,-119,1111,control,-123,QUE SE DICE 49,counter,-121
+datos4.csv,36,2026-04-28 14:45:25,1111,control,-124,1111,control,-122,0000,control,-122
+datos4.csv,37,2026-04-28 14:45:28,QUE SE DICE 51,counter,-120,1111,control,-124,0000,control,-124
+datos4.csv,38,2026-04-28 14:45:29,1111,control,-119,QUE SE DICE 53,counter,-116,1111,control,-123
+datos4.csv,39,2026-04-28 14:45:30,0000,control,-124,QUE SE DICE 54,counter,-117,111,numeric,-120
+datos4.csv,40,2026-04-28 14:45:33,QUE SE DICE 55,counter,-120,1111,control,-123,0000,control,-123
+datos4.csv,41,2026-04-28 14:45:34,QUE SE DICE 56,counter,-116,0000,control,-122,QUE SE DICE 57,counter,-119
+datos4.csv,42,2026-04-28 14:45:36,1111,control,-122,QUE SE DICE 58,counter,-120,1111,control,-123
+datos4.csv,43,2026-04-28 14:45:38,QUE SE DICE 59,counter,-120,1111,control,-124,0000,control,-124
+datos4.csv,44,2026-04-28 14:45:39,QUE SE DICE 60,counter,-120,1111,control,-124,0000,control,-124
+datos4.csv,45,2026-04-28 14:45:41,=111,unknown,-122,19,numeric,-121,QUE SE DICE 63,counter,-120
+datos4.csv,46,2026-04-28 14:45:43,1111,control,-123,QUE SE DICE 64,counter,-118,1111,control,-123
+datos4.csv,47,2026-04-28 14:45:46,QUE SE DICE 65,counter,-120,1111,control,-124,QUE SE DICE 66,counter,-120
+datos4.csv,48,2026-04-28 14:45:47,1111,control,-124,0000,control,-123,QUE SE DICE 67,counter,-120
+datos4.csv,49,2026-04-28 14:45:49,1111,control,-123,1111,control,-122,0000,control,-123
+datos4.csv,50,2026-04-28 14:45:51,QUE SE DICE 69,counter,-119,1111,control,-122,1111,control,-121
+datos4.csv,51,2026-04-28 14:45:54,QUE SE DICE 71,counter,-119,1111,control,-122,QUE SE DICE 72,counter,-118
+datos4.csv,52,2026-04-28 14:45:55,==11,unknown,-120,0000,control,-120,QUE SE DICE 73,counter,-118
+datos4.csv,53,2026-04-28 14:45:57,0000,control,-119,QUE SE DICE 74,counter,-120,1111,control,-124
+datos4.csv,54,2026-04-28 14:45:59,QUE SE DICE 75,counter,-117,1111,control,-122,0000,control,-121
+datos4.csv,55,2026-04-28 14:46:00,QUE SE DICE 76,counter,-121,1111,control,-122,0000,control,-123
+datos4.csv,56,2026-04-28 14:46:02,QUE SE DICE 77,counter,-118,1111,control,-121,QUE SE DICE 78,counter,-119
+datos4.csv,57,2026-04-28 14:46:03,1111,control,-122,1111,control,-123,0000,control,-123
+datos4.csv,58,2026-04-28 14:46:06,1111,control,-120,0000,control,-124,1111,control,-122
+datos4.csv,59,2026-04-28 14:46:07,0000,control,-124,QUE SE DIC82,unknown,-116,0000,control,-122
+datos4.csv,60,2026-04-28 14:46:10,QUE SE DICE 83,counter,-120,1111,control,-124,QUE SE DICE 84,counter,-119
+datos4.csv,61,2026-04-28 14:46:11,1111,control,-123,QUE SE DMCE 85]Z,unknown,-119,1111,control,-122
+datos4.csv,62,2026-04-28 14:46:14,QUE SE DICE 86,counter,-121,1111,control,-124,0000,control,-123
+datos4.csv,63,2026-04-28 14:46:16,QUE SE DICE 88,counter,-119,1111,control,-122,QUE SE DICE 89,counter,-118
+datos4.csv,64,2026-04-28 14:46:18,1111,control,-123,0000,control,-122,0000,control,-122
+datos4.csv,65,2026-04-28 14:46:20,QUE SE DICE 91,counter,-120,1111,control,-124,QUE SE DICE 92,counter,-120
+datos4.csv,66,2026-04-28 14:46:21,1111,control,-124,0000,control,-123,0000,control,-123
+datos4.csv,67,2026-04-28 14:46:24,Sve ZODIC a|p,unknown,-117,1111,control,-123,4000,numeric,-123
+datos4.csv,68,2026-04-28 14:46:25,QUE SE DICE 95,counter,-120,1111,control,-123,QUE SE DICE 96,counter,-117
+datos4.csv,69,2026-04-28 14:46:27,1111,control,-123,QUE SE DICE 97,counter,-119,1111,control,-124
+datos4.csv,70,2026-04-28 14:46:29,1111,control,-123,0000,control,-124,7;1q,unknown,-121
+datos4.csv,71,2026-04-28 14:46:31,0000,control,-123,QUE SE DICE 100,counter,-120,1111,control,-124
+datos4.csv,72,2026-04-28 14:46:33,0000,control,-124,QUE SE DICE 10,counter,-120,1111,control,-124
+datos4.csv,73,2026-04-28 14:46:36,1111,control,-119,000,numeric,-121,QE SE d @ 104,unknown,-119
+datos4.csv,74,2026-04-28 14:46:37,1111,control,-123,0000,control,-120,QUE SE DICE 106,counter,-106
+datos4.csv,75,2026-04-28 14:46:40,1111,control,-110,0000,control,-111,1111,control,-122
+datos4.csv,76,2026-04-28 14:46:42,QUE SE DICE 108,counter,-118,QUE SE DICE 109,counter,-120,1111,control,-124
+datos4.csv,77,2026-04-28 14:46:44,0000,control,-123,4t44,unknown,-123,QUE SE DICE 111,counter,-120
+datos4.csv,78,2026-04-28 14:46:47,,unknown,-124,c gAE@49,unknown,-120,1111,control,-124
+datos4.csv,79,2026-04-28 14:46:49,1100,numeric,-120,0000,control,-120,QUE SE DICE 115,counter,-120
+datos4.csv,80,2026-04-28 14:46:52,T1b7,unknown,-121,111,numeric,-122,QUE SE DICE 117,counter,-120
+datos4.csv,81,2026-04-28 14:46:54,0000,control,-124,11,numeric,-122,QUEE)DICE9,unknown,-119
+datos4.csv,82,2026-04-28 14:46:57,,unknown,-121,QUE SE DICE 120,counter,-120,0000,control,-123
+datos4.csv,83,2026-04-28 14:46:59,QUE SE DICE 121,counter,-119,1111,control,-124,QUE SE DICE 122,counter,-121
+datos4.csv,84,2026-04-28 14:47:01,8<00,unknown,-120,QUE SE DICE 123,counter,-117,1111,control,-122
+datos4.csv,85,2026-04-28 14:47:03,QUE SE DICE 124,counter,-119,1111,control,-123,QUE SE DICE 125,counter,-119
+datos4.csv,86,2026-04-28 14:47:05,1111,control,-123,QUE SE DICE 126,counter,-119,1111,control,-122
+datos4.csv,87,2026-04-28 14:47:06,0000,control,-123,QUE SE DICE 127,counter,-120,111,numeric,-123
+datos4.csv,88,2026-04-28 14:47:07,0000,control,-124,QUE SE DICE 128,counter,-118,1111,control,-123
+datos4.csv,89,2026-04-28 14:47:09,0000,control,-112,QUE uDICE 129,unknown,-119,1111,control,-123
+datos4.csv,90,2026-04-28 14:47:11,QUE SE DICE 130,counter,-120,1 1,unknown,-119,QUE SE DICE 131,counter,-114
+datos4.csv,91,2026-04-28 14:47:13,1111,control,-116,0000,control,-121,QUE SE DICE 132,counter,-119
+datos4.csv,92,2026-04-28 14:47:14,1111,control,-120,0000,control,-122,QUE SE DICE 133,counter,-118
+datos4.csv,93,2026-04-28 14:47:15,1111,control,-122,0000,control,-122,Re YDGU5,unknown,-120
+datos4.csv,94,2026-04-28 14:47:18,QUE SE DICE 135,counter,-119,1111,control,-123,0000,control,-122
+datos4.csv,95,2026-04-28 14:47:19,QUE SE DICE 136,counter,-118,1111,control,-122,0000,control,-123
+datos4.csv,96,2026-04-28 14:47:20,QUE SE DICE 137,counter,-120,1111,control,-123,0000,control,-123
+datos4.csv,97,2026-04-28 14:47:22,QUE SE DICE 138,counter,-119,1111,control,-123,0000,control,-123
+datos4.csv,98,2026-04-28 14:47:24,QUE SE DICE 140,counter,-120,0111,numeric,-121,0000,control,-124
+datos4.csv,99,2026-04-28 14:47:26,QUE SE DIC%F1R1,unknown,-118,0000,control,-116,QUE SE DICE 142,counter,-117
+datos4.csv,100,2026-04-28 14:47:27,1111,control,-120,0000,control,-120,QUE SE %$,unknown,-117
+datos4.csv,101,2026-04-28 14:47:31,QUE SE DICE 145,counter,-120,1111,control,-123,1111,control,-121
+datos4.csv,102,2026-04-28 14:47:34,1111,control,-121,1111,control,-123,11,numeric,-120
+datos4.csv,103,2026-04-28 14:47:37,QUE SE DICE 150,counter,-120,1111,control,-124,1111,control,-123
+datos4.csv,104,2026-04-28 14:47:39,0000,control,-124,QUE SE DICE 152,counter,-119,1111,control,-122
+datos4.csv,105,2026-04-28 14:47:40,0000,control,-122,QUE SE DICE 153,counter,-119,0000,control,-123
+datos4.csv,106,2026-04-28 14:47:43,QUE SE DICE 2,counter,-120,1111,control,-123,QUE SE DICE 155,counter,-119
+datos4.csv,107,2026-04-28 14:47:44,0000,control,-123,0000,control,-122,0000,control,-122
+datos4.csv,108,2026-04-28 14:47:48,QUE0BE DCE 158,unknown,-120,1111,control,-124,0000,control,-124
+datos4.csv,109,2026-04-28 14:47:49,1111,control,-123,cgV!S DICE 160,unknown,-117,QUE SE DICE 161,counter,-120
+datos4.csv,110,2026-04-28 14:47:52,111,numeric,-124,QUE SE DICE 162,counter,-119,111,numeric,-123
+datos4.csv,111,2026-04-28 14:47:53,0000,control,-123,QUE SE DICE 163,counter,-120,1111,control,-123
+datos4.csv,112,2026-04-28 14:47:55,000,numeric,-122,!11,unknown,-119,s](SO*DICE 165,unknown,-121
+datos4.csv,113,2026-04-28 14:47:58,QUE SE DICE 166,counter,-120,QUE SE DICE 1,counter,-118,QUE SE DICE 168,counter,-119
+datos4.csv,114,2026-04-28 14:48:01,1111,control,-124,0000,control,-124,QUE qE DICE 16,unknown,-118
+datos4.csv,115,2026-04-28 14:48:02,1111,control,-122,QUE SE DICE 14,counter,-118,QUE SE DICE 171,counter,-119
+datos4.csv,116,2026-04-28 14:48:05,1111,control,-123,QUE SE DICE 172,counter,-120,1111,control,-123
+datos4.csv,117,2026-04-28 14:48:08,1111,control,-121,0000,control,-124,QUE SEDICE116,unknown,-117
+datos4.csv,118,2026-04-28 14:48:09,1111,control,-121,QUE SE DICE 175,counter,-119,0000,control,-124
+datos4.csv,119,2026-04-28 14:48:12,1111,control,-123,QUE SE DICE 177,counter,-119,1111,control,-123
+datos4.csv,120,2026-04-28 14:48:14,QUE SE DICE 178,counter,-120,1111,control,-121,QUE SE DICE 179,counter,-119
+datos4.csv,121,2026-04-28 14:48:16,1111,control,-122,0,numeric,-120,QUE SE DICE 180,counter,-120
+datos4.csv,122,2026-04-28 14:48:17,1111,control,-122,QUE SE DICE 181,counter,-119,1111,control,-123
+datos4.csv,123,2026-04-28 14:48:18,0000,control,-124,QUE SE DICE 182,counter,-118,0000,control,-123
+datos4.csv,124,2026-04-28 14:48:21,QUE SE DICE 183,counter,-119,1111,control,-124,0000,control,-122
+datos4.csv,125,2026-04-28 14:48:22,QUE SE DICE 184,counter,-121,1111,control,-122,0000,control,-124
+datos4.csv,126,2026-04-28 14:48:23,QUE SE DICE 185,counter,-117,1111,control,-121,QUE SE DICE 186,counter,-120
+datos4.csv,127,2026-04-28 14:48:25,1111,control,-123,0000,control,-122,QUE SE DICE 187,counter,-118
+datos4.csv,128,2026-04-28 14:48:26,1111,control,-124,0000,control,-121,"QE` LpI,FQ88",unknown,-116
+datos4.csv,129,2026-04-28 14:48:27,0000,control,-120,QUE S DICE 189,unknown,-118,1111,control,-123
+datos4.csv,130,2026-04-28 14:48:30,QE S DICE 190,unknown,-119,1111,control,-125,QUE SE DICE 191,counter,-120
+datos4.csv,131,2026-04-28 14:48:31,1111,control,-121,0000,control,-124,QUE SE DICE 192,counter,-119
+datos4.csv,132,2026-04-28 14:48:33,0000,control,-121,QUE SE DICE 193,counter,-118,1111,control,-124
+datos4.csv,133,2026-04-28 14:48:34,0000,control,-123,QUE SE DICE 94,counter,-119,1111,control,-122
+datos4.csv,134,2026-04-28 14:48:36,QUE SE DICE 195,counter,-119,1111,control,-123,QUE SE DICE 196,counter,-120
+datos4.csv,135,2026-04-28 14:48:38,1111,control,-124,0000,control,-122,QUE SE DICE 197,counter,-120
+datos4.csv,136,2026-04-28 14:48:39,1111,control,-124,0000,control,-123,QUE SE DICE 198,counter,-120
+datos4.csv,137,2026-04-28 14:48:41,0000,control,-122,111!,unknown,-120,!000,unknown,-123
+datos4.csv,138,2026-04-28 14:48:43,QUE SE DICE 200,counter,-119,1111,control,-123,QUE SE DICE 201,counter,-119
+datos4.csv,139,2026-04-28 14:48:44,1111,control,-124,QUE SE DICE 202,counter,-120,1111,control,-123
+datos4.csv,140,2026-04-28 14:48:47,QUE SE DICE 203,counter,-121,1111,control,-123,QUE SE DICE 20,counter,-119
+datos4.csv,141,2026-04-28 14:48:48,5a`1,unknown,-124,QUE SE DICE 206,counter,-121,Q 1,unknown,-123
+datos4.csv,142,2026-04-28 14:48:52,QUE DIC b07,unknown,-119,0000,control,-124,3000,numeric,-122
+datos4.csv,143,2026-04-28 14:48:55,QUE SE DICE 209,counter,-119,0000,control,-124,QUE SE DICE 210,counter,-120
+datos4.csv,144,2026-04-28 14:48:56,1111,control,-123,0000,control,-120,QUE SE DICE 212,counter,-119
+datos4.csv,145,2026-04-28 14:48:59,1111,control,-123,QUE SE IO 213,unknown,-120,1111,control,-124
+datos4.csv,146,2026-04-28 14:49:00,0000,control,-124,QUE SE DICE 214,counter,-121,1111,control,-123
+datos4.csv,147,2026-04-28 14:49:03,QUE SE DICE 215,counter,-120,1111,control,-123,QUE SE DICE 216,counter,-120
+datos4.csv,148,2026-04-28 14:49:04,1111,control,-122,0000,control,-123,QUE SE DICE 217,counter,-120
+datos4.csv,149,2026-04-28 14:49:05,1111,control,-124,QUE SE CE 218,unknown,-119,111,numeric,-124
+datos4.csv,150,2026-04-28 14:49:08,QUE SO DICE 219,unknown,-120,1111,control,-123,0000,control,-124
+datos4.csv,151,2026-04-28 14:49:09,QUE SE DICE 220,counter,-120,# 0,unknown,-123,QUE SE DICE 221,counter,-119
+datos4.csv,152,2026-04-28 14:49:11,1111,control,-123,0000,control,-124,QUE SE DICE 222,counter,-120
+datos4.csv,153,2026-04-28 14:49:12,011,numeric,-119,QUE SE DICE 223,counter,-120,1111,control,-124
+datos4.csv,154,2026-04-28 14:49:14,QUE S(DICE 224,unknown,-120,1111,control,-123,QUE SE DICE 225,counter,-120
+datos4.csv,155,2026-04-28 14:49:16,1111,control,-124,0000,control,-123,QUE SE DICE 226,counter,-121
+datos4.csv,156,2026-04-28 14:49:17,2r20,unknown,-123,,,,,,

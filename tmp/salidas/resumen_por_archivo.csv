@@ -1,0 +1,5 @@
+archivo,mensajes_totales,mensajes_contador,mensajes_control,mensajes_corregidos,mensajes_corruptos,rssi_faltantes,rssi_promedio,rssi_min,rssi_max,bloques
+datos1.csv,564,189,375,0,0,1,-114.18,-123,-102,188
+datos2.csv,607,205,386,8,13,0,-121.05,-124,-115,203
+datos3.csv,633,222,407,0,4,0,-120.05,-124,-107,211
+datos4.csv,469,151,252,25,49,0,-120.14,-125,-106,157
